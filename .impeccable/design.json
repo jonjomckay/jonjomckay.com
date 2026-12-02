@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T18:43:44Z",
+  "title": "Design System: Jonjo McKay",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Blue Ink",
+        "tonalRamp": ["oklch(15% 0.028 271)", "oklch(25% 0.055 271)", "oklch(35% 0.086 271)", "oklch(45% 0.113 271)", "oklch(58% 0.129 271)", "oklch(70% 0.101 271)", "oklch(83% 0.062 271)", "oklch(95% 0.026 271)"]
+      },
+      "terracotta": {
+        "role": "secondary",
+        "displayName": "Terracotta",
+        "tonalRamp": ["oklch(15% 0.025 34)", "oklch(25% 0.048 34)", "oklch(35% 0.075 34)", "oklch(45% 0.099 34)", "oklch(58% 0.112 34)", "oklch(70% 0.087 34)", "oklch(83% 0.054 34)", "oklch(95% 0.022 34)"]
+      },
+      "ochre": {
+        "role": "secondary",
+        "displayName": "Ochre",
+        "tonalRamp": ["oklch(15% 0.022 83)", "oklch(25% 0.044 83)", "oklch(35% 0.068 83)", "oklch(45% 0.089 83)", "oklch(58% 0.101 83)", "oklch(70% 0.079 83)", "oklch(83% 0.049 83)", "oklch(95% 0.020 83)"]
+      },
+      "deep-teal": {
+        "role": "secondary",
+        "displayName": "Deep Teal",
+        "tonalRamp": ["oklch(15% 0.012 206)", "oklch(25% 0.024 206)", "oklch(35% 0.037 206)", "oklch(45% 0.049 206)", "oklch(58% 0.055 206)", "oklch(70% 0.043 206)", "oklch(83% 0.027 206)", "oklch(95% 0.011 206)"]
+      },
+      "lilac": {
+        "role": "secondary",
+        "displayName": "Quiet Lilac",
+        "tonalRamp": ["oklch(15% 0.003 291)", "oklch(25% 0.006 291)", "oklch(35% 0.009 291)", "oklch(45% 0.012 291)", "oklch(58% 0.013 291)", "oklch(70% 0.010 291)", "oklch(83% 0.006 291)", "oklch(95% 0.003 291)"]
+      },
+      "warm-paper": {
+        "role": "neutral",
+        "displayName": "Warm Paper",
+        "tonalRamp": ["oklch(15% 0.002 90)", "oklch(25% 0.005 90)", "oklch(35% 0.007 90)", "oklch(45% 0.010 90)", "oklch(58% 0.011 90)", "oklch(70% 0.009 90)", "oklch(83% 0.005 90)", "oklch(95% 0.002 90)"]
+      },
+      "dark-ink": {
+        "role": "neutral",
+        "displayName": "Dark Ink",
+        "tonalRamp": ["oklch(15% 0.010 279)", "oklch(25% 0.020 279)", "oklch(35% 0.031 279)", "oklch(45% 0.040 279)", "oklch(58% 0.046 279)", "oklch(70% 0.036 279)", "oklch(83% 0.022 279)", "oklch(95% 0.009 279)"]
+      },
+      "muted-ink": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "tonalRamp": ["oklch(15% 0.007 285)", "oklch(25% 0.015 285)", "oklch(35% 0.023 285)", "oklch(45% 0.030 285)", "oklch(58% 0.034 285)", "oklch(70% 0.026 285)", "oklch(83% 0.016 285)", "oklch(95% 0.007 285)"]
+      },
+      "paper-rule": {
+        "role": "neutral",
+        "displayName": "Paper Rule",
+        "tonalRamp": ["oklch(15% 0.003 89)", "oklch(25% 0.006 89)", "oklch(35% 0.010 89)", "oklch(45% 0.013 89)", "oklch(58% 0.014 89)", "oklch(70% 0.011 89)", "oklch(83% 0.007 89)", "oklch(95% 0.003 89)"]
+      },
+      "lilac-rule": {
+        "role": "neutral",
+        "displayName": "Lilac Rule",
+        "tonalRamp": ["oklch(15% 0.007 292)", "oklch(25% 0.013 292)", "oklch(35% 0.020 292)", "oklch(45% 0.027 292)", "oklch(58% 0.030 292)", "oklch(70% 0.024 292)", "oklch(83% 0.015 292)", "oklch(95% 0.006 292)"]
+      },
+      "ochre-stroke": {
+        "role": "secondary",
+        "displayName": "Brown Diagram Stroke",
+        "tonalRamp": ["oklch(15% 0.016 63)", "oklch(25% 0.032 63)", "oklch(35% 0.050 63)", "oklch(45% 0.066 63)", "oklch(58% 0.075 63)", "oklch(70% 0.058 63)", "oklch(83% 0.036 63)", "oklch(95% 0.015 63)"]
+      },
+      "teal-stroke": {
+        "role": "secondary",
+        "displayName": "Pale Green Diagram Stroke",
+        "tonalRamp": ["oklch(15% 0.004 134)", "oklch(25% 0.007 134)", "oklch(35% 0.011 134)", "oklch(45% 0.014 134)", "oklch(58% 0.016 134)", "oklch(70% 0.013 134)", "oklch(83% 0.008 134)", "oklch(95% 0.003 134)"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The bold blue name; fluid size from 3rem to 6rem." },
+      "headline": { "displayName": "Section Headline", "purpose": "The work heading and smaller closing headings." },
+      "project-title": { "displayName": "Project Title", "purpose": "Underlined titles for featured and compact projects." },
+      "body": { "displayName": "Body", "purpose": "Project descriptions and other reading copy." },
+      "label": { "displayName": "Profile Link", "purpose": "Small, semibold links in the profile row." }
+    },
+    "shadows": [
+      { "name": "phone-screen", "value": "0 0.7rem 1.6rem rgb(0 0 0 / 0.34)", "purpose": "Separates Fritter’s phone frames from the blue field." },
+      { "name": "desktop-window", "value": "0 0.85rem 2rem #542d2766", "purpose": "Seats Sangward’s window on its terracotta field." },
+      { "name": "illustrated-halo", "value": "0 0 0 1.8rem #5264b1", "purpose": "Draws a ring behind the Fritter screens; not an elevation level." }
+    ],
+    "motion": [
+      { "name": "fritter-screen-fan", "value": "transform 320ms cubic-bezier(0.2, 0.7, 0.2, 1)", "purpose": "On hover or visible focus, the screens move outward and up. Reduced motion retains the resting angles and visible focus." }
+    ],
+    "breakpoints": [
+      { "name": "single-column", "value": "43rem" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Profile Row",
+      "kind": "nav",
+      "refersTo": "profile-link",
+      "description": "A quiet, wrapping location and profile rail with underlined links.",
+      "html": "<div class=\"ds-profiles\"><span>Devon, UK</span><nav aria-label=\"Profiles\"><ul><li><a href=\"https://github.com/jonjomckay\">GitHub</a></li><li><a href=\"https://www.last.fm/user/beefkidney\">Last.fm</a></li><li><a href=\"https://www.linkedin.com/in/jonjomckay/\">LinkedIn</a></li></ul></nav></div>",
+      "css": ".ds-profiles { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.15rem 1rem; min-height: 4.15rem; border-bottom: 1px solid var(--line, #d8d4ca); background: var(--paper, #f9f6ee); font: 0.875rem/1.6 Onest, system-ui, sans-serif; } .ds-profiles span { color: var(--muted, #56566b); font-weight: 600; } .ds-profiles ul { display: flex; flex-wrap: wrap; gap: 0.15rem 1.2rem; margin: 0; padding: 0; list-style: none; } .ds-profiles a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--blue, #3f509f); font-weight: 650; text-decoration: underline 0.065em; text-underline-offset: 0.22em; } .ds-profiles a:hover { text-decoration-thickness: 0.14em; } .ds-profiles a:focus-visible { outline: 2px solid var(--blue, #3f509f); outline-offset: 4px; }"
+    },
+    {
+      "name": "Fritter Featured Project",
+      "kind": "card",
+      "refersTo": "featured-blue-cover",
+      "description": "A linked blue cover with real phone screens that fan on hover or visible focus.",
+      "html": "<a class=\"ds-fritter\" href=\"https://github.com/jonjomckay/fritter\" aria-labelledby=\"ds-fritter-title\"><figure><img src=\"/assets/projects/fritter-groups.webp\" width=\"540\" height=\"1206\" alt=\"Fritter’s Groups screen showing categories for subscriptions\"><img src=\"/assets/projects/fritter-subscriptions.webp\" width=\"540\" height=\"1206\" alt=\"Fritter’s Subscriptions screen listing followed accounts\"></figure><h3 id=\"ds-fritter-title\">Fritter</h3></a>",
+      "css": ".ds-fritter { display: block; color: var(--ink, #24263f); font-family: Onest, system-ui, sans-serif; text-decoration: none; } .ds-fritter figure { position: relative; isolation: isolate; overflow: hidden; height: clamp(13rem, 29vw, 20.5rem); margin: 0; border-radius: 0.875rem; background: var(--fritter-cover, #3f509f); } .ds-fritter figure::before { content: ''; position: absolute; z-index: -1; inset: 7% auto auto 17%; width: 73%; aspect-ratio: 1; box-sizing: border-box; border: 1px solid var(--fritter-outline, #8998d2); border-radius: 50%; box-shadow: 0 0 0 1.8rem var(--fritter-ring, #5264b1); } .ds-fritter img { position: absolute; box-sizing: border-box; width: 30%; max-width: 11.75rem; height: auto; border: 0.32rem solid #171e2e; border-radius: 1.05rem; box-shadow: 0 0.7rem 1.6rem rgb(0 0 0 / 0.34); } .ds-fritter img:first-child { top: 15%; right: 51%; transform: rotate(-9deg); } .ds-fritter img:last-child { top: 9%; left: 53%; transform: rotate(8deg); } .ds-fritter h3 { margin: 0.75rem 0 0; font-size: 1.55rem; line-height: 1.07; letter-spacing: -0.026em; text-decoration: underline 0.065em; text-underline-offset: 0.22em; } .ds-fritter:hover { color: var(--blue, #3f509f); } .ds-fritter:hover h3 { text-decoration-thickness: 0.14em; } .ds-fritter:focus-visible { outline: 2px solid var(--blue, #3f509f); outline-offset: 4px; } @media (max-width: 43rem) { .ds-fritter figure { height: clamp(13rem, 59vw, 18.25rem); } .ds-fritter img { width: 32%; } } @media (prefers-reduced-motion: no-preference) { .ds-fritter img { transition: transform 320ms cubic-bezier(0.2, 0.7, 0.2, 1); } .ds-fritter:is(:hover, :focus-visible) img:first-child { transform: translate(-0.3rem, -0.4rem) rotate(-12deg); } .ds-fritter:is(:hover, :focus-visible) img:last-child { transform: translate(0.3rem, -0.4rem) rotate(11deg); } }"
+    },
+    {
+      "name": "Sangward Featured Project",
+      "kind": "card",
+      "refersTo": "featured-terracotta-cover",
+      "description": "A contained desktop screenshot on terracotta; the cover and title share a source link.",
+      "html": "<a class=\"ds-sangward\" href=\"https://github.com/jonjomckay/sangward\" aria-labelledby=\"ds-sangward-title\"><figure><img src=\"/assets/projects/sangward-vault.webp\" width=\"800\" height=\"533\" alt=\"Sangward’s Linux desktop window with example vault entries in the sidebar\"></figure><h3 id=\"ds-sangward-title\">Sangward</h3></a>",
+      "css": ".ds-sangward { display: block; color: var(--ink, #24263f); font-family: Onest, system-ui, sans-serif; text-decoration: none; } .ds-sangward figure { display: grid; place-items: center; overflow: hidden; height: clamp(13rem, 29vw, 20.5rem); margin: 0; border-radius: 0.875rem; background: var(--clay, #bd6955); } .ds-sangward img { width: 83%; height: auto; max-height: 84%; object-fit: contain; border-radius: 0.45rem; box-shadow: 0 0.85rem 2rem #542d2766; } .ds-sangward h3 { margin: 0.75rem 0 0; font-size: 1.55rem; line-height: 1.07; letter-spacing: -0.026em; text-decoration: underline 0.065em; text-underline-offset: 0.22em; } .ds-sangward:hover { color: var(--blue, #3f509f); } .ds-sangward:hover h3 { text-decoration-thickness: 0.14em; } .ds-sangward:focus-visible { outline: 2px solid var(--blue, #3f509f); outline-offset: 4px; } @media (max-width: 43rem) { .ds-sangward figure { height: clamp(13rem, 59vw, 18.25rem); } .ds-sangward img { width: auto; max-width: 86%; } }"
+    },
+    {
+      "name": "Compact Projects",
+      "kind": "card",
+      "refersTo": "ochre-diagram",
+      "description": "Two compact project rows with decorative scan-flow and radio diagrams.",
+      "html": "<div class=\"ds-compact-projects\"><article><figure aria-hidden=\"true\"><svg viewBox=\"0 0 118 68\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"14\" width=\"34\" height=\"40\" rx=\"4\"/><rect x=\"80\" y=\"14\" width=\"34\" height=\"40\" rx=\"4\"/><path d=\"M11 26h20m-20 8h14m-14 8h19m7-8h42m-17-6 7 6-7 6m25-7 5 5 8-9\"/></svg></figure><div><h3><a href=\"https://github.com/jonjomckay/quahog\">Quahog</a></h3><p>A client for ClamAV’s scanning daemon. <strong>About 10 million</strong> <a href=\"https://packagist.org/packages/xenolope/quahog\">Packagist downloads</a>.</p></div></article><article><figure aria-hidden=\"true\"><svg viewBox=\"0 0 118 68\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\"><path d=\"M24 7a44 44 0 0 0 0 54m12-45a29 29 0 0 0 0 36m11-28a16 16 0 0 0 0 20m24 0a16 16 0 0 0 0-20m11 28a29 29 0 0 0 0-36m12 45a44 44 0 0 0 0-54\"/><circle cx=\"59\" cy=\"34\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/></svg></figure><div><h3><a href=\"https://github.com/jonjomckay/radiod\">radiod</a></h3><p>A Linux internet radio daemon that works with desktop media controls.</p></div></article></div>",
+      "css": ".ds-compact-projects { display: grid; grid-template-columns: minmax(0, 1.27fr) minmax(0, 1fr); gap: 1.85rem clamp(1rem, 2.5vw, 2rem); color: var(--ink, #24263f); font: 1rem/1.6 Onest, system-ui, sans-serif; } .ds-compact-projects article { display: grid; grid-template-columns: clamp(5rem, 13vw, 8rem) minmax(0, 1fr); align-items: center; gap: clamp(0.75rem, 2.2vw, 1.4rem); padding-top: 1.25rem; border-top: 1px solid var(--line, #d8d4ca); } .ds-compact-projects figure { display: grid; place-items: center; box-sizing: border-box; width: 100%; aspect-ratio: 1.36; margin: 0; padding: 0.65rem; border-radius: 0.75rem; background: var(--gold, #ebc57c); color: var(--quahog-ink, #664019); } .ds-compact-projects article + article figure { background: var(--teal, #2d6066); color: #e7eee3; } .ds-compact-projects svg { display: block; width: 100%; height: auto; } .ds-compact-projects h3 { margin: 0; font-size: 1.55rem; line-height: 1.07; letter-spacing: -0.026em; } .ds-compact-projects p { margin: 0.34rem 0 0; max-width: 66ch; text-wrap: pretty; } .ds-compact-projects a { color: var(--blue, #3f509f); text-decoration: underline 0.065em; text-underline-offset: 0.22em; } .ds-compact-projects h3 a { color: var(--ink, #24263f); } .ds-compact-projects a:hover { color: var(--blue, #3f509f); text-decoration-thickness: 0.14em; } .ds-compact-projects a:focus-visible { outline: 2px solid var(--blue, #3f509f); outline-offset: 4px; } @media (max-width: 43rem) { .ds-compact-projects { grid-template-columns: 1fr; row-gap: 1.45rem; } }"
+    },
+    {
+      "name": "Lilac Closing Field",
+      "kind": "custom",
+      "refersTo": "closing-field",
+      "description": "Two quieter columns on a continuous lilac band, with hairline role rows.",
+      "html": "<div class=\"ds-closing\"><div class=\"ds-closing-grid\"><section aria-labelledby=\"ds-roles-title\"><h2 id=\"ds-roles-title\">Recent roles</h2><ul><li><strong>Noded</strong><span><time datetime=\"2025-01\">Jan 2025</time>–present</span></li><li><strong>VoxSmart</strong><span><time datetime=\"2024-01\">Jan 2024</time>–<time datetime=\"2025-01\">Jan 2025</time></span></li><li><strong>Boomi</strong><span><time datetime=\"2017\">2017</time>–<time datetime=\"2024\">2024</time></span></li><li><div><strong>ManyWho</strong> <small>(acquired by Boomi in 2017)</small></div><span><time datetime=\"2014\">2014</time>–<time datetime=\"2017\">2017</time></span></li></ul></section><section aria-labelledby=\"ds-personal-title\"><h2 id=\"ds-personal-title\">Outside work</h2><p>I live in beautiful Devon on England’s south coast with my wife, Yangkyi. I like tinkering with side projects, going to the pub quiz, and messing around with woodworking.</p></section></div></div>",
+      "css": ".ds-closing { padding-block: clamp(2rem, 5vw, 3.65rem); background: var(--lilac, #ecebf5); color: var(--ink, #24263f); font: 1rem/1.6 Onest, system-ui, sans-serif; } .ds-closing-grid { display: grid; grid-template-columns: minmax(0, 1.27fr) minmax(0, 1fr); gap: 2rem clamp(2rem, 5vw, 5rem); width: min(100% - clamp(2.5rem, 8vw, 7rem), 70rem); margin-inline: auto; } .ds-closing h2 { margin: 0 0 0.95rem; font-size: 1.45rem; font-weight: 750; line-height: 1.07; letter-spacing: -0.032em; } .ds-closing ul { margin: 0; padding: 0; list-style: none; } .ds-closing li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.15rem 0.75rem; padding-block: 0.5rem; border-bottom: 1px solid var(--lilac-line, #ccc9df); } .ds-closing li:first-child { padding-top: 0; } .ds-closing li span { font-variant-numeric: tabular-nums; font-size: 0.875rem; color: var(--muted, #56566b); } .ds-closing p { margin: 0; max-width: 46ch; text-wrap: pretty; } @media (max-width: 43rem) { .ds-closing-grid { grid-template-columns: 1fr; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Software Portfolio Spread",
+    "overview": "The page feels like a warm paper portfolio opened to a well-edited spread. Bold blue lettering makes the introduction personal and direct; real software screens do the work of showing what was made.\n\nColour is richest behind the work. Compact diagrams, thin rules and a quiet lilac field give supporting material a place without asking it to compete with the screenshots.",
+    "keyCharacteristics": [
+      "Warm paper and bold blue lettering",
+      "Asymmetric screenshot spread with compact vector entries",
+      "Flat reading surfaces with depth only inside featured artwork"
+    ],
+    "rules": [
+      { "name": "The Painted Fields Rule", "body": "Use strong colour behind project imagery and keep its explanation on paper. Let the lilac closing field read as one continuous band.", "section": "colors" },
+      { "name": "The Artwork-Only Depth Rule", "body": "Paper, links, compact diagrams and the closing band stay flat. Soft shadows belong to the real screens inside the featured covers: a dark blur under Fritter’s phone frames and a warm blur under the Sangward window. Fritter’s outlined halo and broad ring are part of the artwork, not page elevation.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do lead with real screenshots and let compact projects use simple diagrams beside their text.",
+      "Do keep link underlines and visible keyboard focus, including when motion is reduced."
+    ],
+    "donts": [
+      "Don't add shadows or boxed panels to ordinary text sections.",
+      "Don't bring the closing material up to the visual weight of the project spread."
+    ]
+  }
+}

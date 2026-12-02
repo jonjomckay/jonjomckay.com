@@ -1,1 +1,13 @@
 .wrangler/
+
+# Installed skill and agent link; restore from skills-lock.json.
+/.agents/skills/impeccable/
+/.claude/skills/impeccable
+/.claude/settings.local.json
+
+# Impeccable's per-user config and generated previews.
+/.impeccable/config.local.json
+/.impeccable/mocks/
+/.impeccable/questions/
+/.impeccable/reference/
+/.impeccable/review/
