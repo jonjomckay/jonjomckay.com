@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="darkreader-lock">
   <meta name="description" content="Jonjo McKay, principal engineer and open-source developer in Exeter, UK. Selected projects, recent roles, and a little about life outside work.">
   <title>Jonjo McKay</title>
   <link rel="stylesheet" href="styles.css">
@@ -12,6 +14,17 @@
   <header class="wrap">
     <div class="topbar">
       <span class="place">Devon, UK</span>
+      <label class="theme-picker" for="theme" title="Colour theme">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none">
+          <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M12 3.5a8.5 8.5 0 0 1 0 17Z" fill="currentColor"/>
+        </svg>
+        <select id="theme" name="theme" aria-label="Colour theme">
+          <option value="auto">Auto</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
+      </label>
       <nav aria-label="Profiles">
         <ul>
           <li><a href="https://github.com/jonjomckay">GitHub</a></li>

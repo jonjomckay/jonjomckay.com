@@ -7,16 +7,49 @@
 }
 
 :root {
+  color-scheme: light;
   --paper: #f9f6ee;
   --ink: #24263f;
   --muted: #56566b;
   --blue: #3f509f;
   --line: #d8d4ca;
+  --fritter-cover: #3f509f;
+  --fritter-outline: #8998d2;
+  --fritter-ring: #5264b1;
   --clay: #bd6955;
   --gold: #ebc57c;
+  --quahog-ink: #664019;
   --teal: #2d6066;
   --lilac: #ecebf5;
   --lilac-line: #ccc9df;
+}
+
+@supports (color: light-dark(white, black)) {
+  :root {
+    color-scheme: light dark;
+    --paper: light-dark(#f9f6ee, #151827);
+    --ink: light-dark(#24263f, #eeedf6);
+    --muted: light-dark(#56566b, #b7bbd0);
+    --blue: light-dark(#3f509f, #a9bafe);
+    --line: light-dark(#d8d4ca, #34394f);
+    --fritter-cover: light-dark(#3f509f, #303e79);
+    --fritter-outline: light-dark(#8998d2, #5d6ca7);
+    --fritter-ring: light-dark(#5264b1, #3b4b86);
+    --clay: light-dark(#bd6955, #8f5046);
+    --gold: light-dark(#ebc57c, #75521f);
+    --quahog-ink: light-dark(#664019, #ffe0a3);
+    --teal: light-dark(#2d6066, #245157);
+    --lilac: light-dark(#ecebf5, #23273b);
+    --lilac-line: light-dark(#ccc9df, #414761);
+  }
+
+  :root:has(#theme option[value="light"]:checked) {
+    color-scheme: light;
+  }
+
+  :root:has(#theme option[value="dark"]:checked) {
+    color-scheme: dark;
+  }
 }
 
 * {
@@ -96,6 +129,40 @@ a:hover {
 .place {
   color: var(--muted);
   font-weight: 600;
+}
+
+.theme-picker {
+  position: relative;
+  display: none;
+  place-items: center;
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+  margin-inline-start: auto;
+  color: var(--muted);
+}
+
+@supports (color: light-dark(white, black)) and selector(:has(option:checked)) {
+  .theme-picker {
+    display: grid;
+  }
+
+  .theme-picker:has(select:focus-visible) {
+    outline: 2px solid var(--blue);
+    outline-offset: 2px;
+  }
+}
+
+.theme-picker:hover {
+  color: var(--blue);
+}
+
+.theme-picker select {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  opacity: 0;
+  cursor: pointer;
 }
 
 .topbar ul {
@@ -208,7 +275,7 @@ h2 {
 
 .fritter {
   isolation: isolate;
-  background: var(--blue);
+  background: var(--fritter-cover);
 }
 
 .fritter::before {
@@ -218,9 +285,9 @@ h2 {
   inset: 7% auto auto 17%;
   width: 73%;
   aspect-ratio: 1;
-  border: 1px solid #8998d2;
+  border: 1px solid var(--fritter-outline);
   border-radius: 50%;
-  box-shadow: 0 0 0 1.8rem #5264b1;
+  box-shadow: 0 0 0 1.8rem var(--fritter-ring);
 }
 
 .fritter img {
@@ -285,7 +352,7 @@ h2 {
 
 .quahog {
   background: var(--gold);
-  color: #664019;
+  color: var(--quahog-ink);
 }
 
 .radiod {
@@ -362,6 +429,18 @@ h2 {
   .sangward img {
     width: auto;
     max-width: 86%;
+  }
+}
+
+@media (max-width: 24rem) {
+  .topbar {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    row-gap: 0;
+  }
+
+  .topbar nav {
+    grid-column: 1 / -1;
   }
 }
 
