@@ -14,16 +14,12 @@
   <header class="wrap">
     <div class="topbar">
       <span class="place">Devon, UK</span>
-      <label class="theme-picker" for="theme" title="Colour theme">
+      <label class="theme-toggle" for="theme" title="Switch light or dark theme">
         <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none">
           <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.6"/>
           <path d="M12 3.5a8.5 8.5 0 0 1 0 17Z" fill="currentColor"/>
         </svg>
-        <select id="theme" name="theme" aria-label="Colour theme">
-          <option value="auto">Auto</option>
-          <option value="light">Light</option>
-          <option value="dark">Dark</option>
-        </select>
+        <input id="theme" type="checkbox" role="switch" aria-label="Use the opposite of the system colour theme">
       </label>
       <nav aria-label="Profiles">
         <ul>

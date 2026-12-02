@@ -19,7 +19,7 @@ Plain HTML and CSS. Hosting is undecided.
 
 Provide a personal home on the web with a short introduction, a selection of work, a compact recent-roles section, and a personal note.
 
-The site provides an Auto, Light, and Dark theme choice. Auto follows the visitor’s system preference; Dark Reader defers to the site’s own themes.
+The site starts with the visitor’s system theme and offers a one-click light/dark toggle. Dark Reader defers to the site’s own themes.
 
 ## Evidence on Hand
 

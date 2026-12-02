@@ -43,12 +43,14 @@
     --lilac-line: light-dark(#ccc9df, #414761);
   }
 
-  :root:has(#theme option[value="light"]:checked) {
-    color-scheme: light;
+  :root:has(#theme:checked) {
+    color-scheme: dark;
   }
 
-  :root:has(#theme option[value="dark"]:checked) {
-    color-scheme: dark;
+  @media (prefers-color-scheme: dark) {
+    :root:has(#theme:checked) {
+      color-scheme: light;
+    }
   }
 }
 
@@ -131,7 +133,7 @@ a:hover {
   font-weight: 600;
 }
 
-.theme-picker {
+.theme-toggle {
   position: relative;
   display: none;
   place-items: center;
@@ -141,26 +143,27 @@ a:hover {
   color: var(--muted);
 }
 
-@supports (color: light-dark(white, black)) and selector(:has(option:checked)) {
-  .theme-picker {
+@supports (color: light-dark(white, black)) and selector(:has(input:checked)) {
+  .theme-toggle {
     display: grid;
   }
 
-  .theme-picker:has(select:focus-visible) {
+  .theme-toggle:has(input:focus-visible) {
     outline: 2px solid var(--blue);
     outline-offset: 2px;
   }
 }
 
-.theme-picker:hover {
+.theme-toggle:hover {
   color: var(--blue);
 }
 
-.theme-picker select {
+.theme-toggle input {
   position: absolute;
   inset: 0;
   inline-size: 100%;
   block-size: 100%;
+  margin: 0;
   opacity: 0;
   cursor: pointer;
 }

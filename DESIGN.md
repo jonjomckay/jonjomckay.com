@@ -143,7 +143,7 @@ Featured covers clip their artwork with soft corners (`0.875rem`); diagram tiles
 
 Profile links sit in a wrapping row and have a minimum `2.75rem` height. Ordinary links are blue; project titles use the main text colour and turn blue on hover. Resting underlines are `0.065em` thick with a `0.22em` offset and thicken to `0.14em` on hover. Keyboard focus adds a `2px` blue outline offset by `4px`; the skip link reveals itself on focus.
 
-The theme icon opens a native picker and shows a visible keyboard focus ring. Auto follows the system preference; Light and Dark override it for the current page. Dark Reader defers to this palette.
+The theme icon switches directly between light and dark and shows a visible keyboard focus ring. The page starts with the system theme. Dark Reader defers to this palette.
 
 ### Featured project spread
 
