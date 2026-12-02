@@ -1,0 +1,10 @@
+# Publish only the website and its assets.
+*
+!/index.html
+!/styles.css
+!/assets/
+!/assets/fonts/
+!/assets/fonts/Onest-OFL.txt
+!/assets/fonts/*.woff2
+!/assets/projects/
+!/assets/projects/*.webp

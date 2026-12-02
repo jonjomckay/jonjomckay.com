@@ -330,18 +330,10 @@ h2 {
   padding-top: 0;
 }
 
-.dates,
-.role-note {
+.dates {
   color: var(--muted);
   font-size: 0.875rem;
-}
-
-.dates {
   font-variant-numeric: tabular-nums;
-}
-
-.role-note {
-  margin-top: 0.55rem;
 }
 
 .personal p {
