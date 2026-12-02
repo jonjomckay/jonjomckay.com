@@ -29,7 +29,7 @@ The site starts with the visitor’s system theme and offers a one-click light/d
 - [Sangward](https://github.com/jonjomckay/sangward) is a native Linux desktop client for Bitwarden-compatible password vaults.
 - [radiod](https://github.com/jonjomckay/radiod) is a Linux internet radio daemon that integrates with desktop media controls via MPRIS.
 - Include the confirmed profile links: [GitHub](https://github.com/jonjomckay), [Last.fm](https://www.last.fm/user/beefkidney), and [LinkedIn](https://www.linkedin.com/in/jonjomckay/). A public email address has not been supplied.
-- Show recent employers and dates: Noded (January 2025–present), VoxSmart (January 2024–January 2025), Boomi (2017–2024), and ManyWho (2014–2017; acquired by Boomi in 2017).
+- Recent roles: Founding Engineer at Noded (January 2025–present); Technical Lead at VoxSmart (January 2024–January 2025); Principal Engineer at Boomi (2017–2024); Senior Engineer at ManyWho (2014–2017; acquired by Boomi in 2017).
 - Jonjo lives in Devon, on England’s south coast, with his wife, Yangkyi. Outside work, he enjoys side projects, pub quizzes, and woodworking.
 
 ## Brand Commitments

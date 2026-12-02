@@ -155,7 +155,7 @@ A decorative line diagram sits beside the linked title and description. The tile
 
 ### Closing field
 
-Use one full-width lilac background, with recent roles and a personal note inside the shared reading frame. Role names and tabular dates share a baseline when they fit and may wrap; a thin lilac rule separates each row.
+Use one full-width closing field, with recent roles and a personal note inside the shared reading frame. Each employer and title sit on the left, with tabular dates on the right. Let the title and acquisition note wrap as needed; separate rows with a thin rule.
 
 ## Do's and Don'ts
 

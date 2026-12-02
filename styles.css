@@ -387,11 +387,10 @@ h2 {
 }
 
 .role {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: baseline;
-  justify-content: space-between;
-  gap: 0.15rem 0.75rem;
+  column-gap: 0.75rem;
   padding-block: 0.5rem;
   border-bottom: 1px solid var(--lilac-line);
 }
@@ -400,10 +399,23 @@ h2 {
   padding-top: 0;
 }
 
+.role-title,
 .dates {
   color: var(--muted);
   font-size: 0.875rem;
+}
+
+.role-title::before {
+  content: "·\00a0";
+}
+
+.dates {
   font-variant-numeric: tabular-nums;
+  text-align: end;
+}
+
+.role small {
+  display: inline-block;
 }
 
 .personal p {
@@ -444,6 +456,14 @@ h2 {
 
   .topbar nav {
     grid-column: 1 / -1;
+  }
+
+  .role-title {
+    display: block;
+  }
+
+  .role-title::before {
+    content: none;
   }
 }
 
