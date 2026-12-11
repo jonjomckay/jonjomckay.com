@@ -12,19 +12,20 @@ Plain HTML and CSS. Hosting is undecided.
 
 ## Users
 
+- Businesses in Exeter and Devon looking for someone to build a website, app or custom software.
 - General visitors who want a quick introduction to the person behind the site.
 - Hiring managers and fellow software engineers who want to learn what the owner does and see examples of their work.
 
 ## Product Purpose
 
-Provide a personal home on the web with a short introduction, a selection of work, a compact recent-roles section, and a personal note.
+Provide a personal home on the web with a short introduction, links to the Websites and Apps & software service pages, a selection of work, a compact recent-roles section, and a personal note.
 
 The site starts with the visitor’s system theme and offers a one-click light/dark toggle. Dark Reader defers to the site’s own themes.
 
 ## Evidence on Hand
 
-- Approved introduction: “I’m Jonjo McKay, a principal engineer based in Exeter, UK. I also build open-source software.”
-- [Fritter](https://github.com/jonjomckay/fritter), a privacy-focused Twitter client, reached 30,000–40,000 daily users at its peak, according to Jonjo. Development ended in 2024.
+- Introduction: “I’m a software developer in Exeter. I build websites and apps for businesses across Devon, and open-source software in my spare time.”
+- [Fritter](https://fritter.cc/), a privacy-focused Twitter client, reached 30,000–40,000 daily users at its peak, according to Jonjo. Development ended in 2024.
 - [Quahog](https://github.com/jonjomckay/quahog), a client for ClamAV’s scanning daemon, had approximately 10 million downloads on [Packagist](https://packagist.org/packages/xenolope/quahog) as of December 2026.
 - [Sangward](https://github.com/jonjomckay/sangward) is a native Linux desktop client for Bitwarden-compatible password vaults.
 - [radiod](https://github.com/jonjomckay/radiod) is a Linux internet radio daemon that integrates with desktop media controls via MPRIS.

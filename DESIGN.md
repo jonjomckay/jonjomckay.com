@@ -145,9 +145,13 @@ Profile links sit in a wrapping row and have a minimum `2.75rem` height. Ordinar
 
 The theme icon switches directly between light and dark and shows a visible keyboard focus ring. The page starts with the system theme. Dark Reader defers to this palette.
 
+### Service links
+
+Under the introduction, a sentence in dark ink says Jonjo is taking on new projects. Below it, one large filled blue link per service page carries the service name, a short line about it and an arrow. On hover the link inverts to a blue outline and the arrow nudges right; reduced motion keeps the arrow still.
+
 ### Featured project spread
 
-Use real software screenshots with descriptive alternative text. Fritter’s two angled screens sit on blue; Sangward’s single desktop screenshot is centred and contained on terracotta. Each cover and underlined title make one source link; supporting copy sits outside it. On hover or keyboard focus, only Fritter’s screens fan slightly out and up (`320ms`, `cubic-bezier(0.2, 0.7, 0.2, 1)`). Reduced motion keeps the resting angles, and the focus outline still appears.
+Use real software screenshots with descriptive alternative text. Fritter’s two angled screens sit on blue; Sangward’s single desktop screenshot is centred and contained on terracotta. Each cover and underlined title make one link: Fritter’s website, or Sangward’s source; supporting copy sits outside it. On hover or keyboard focus, only Fritter’s screens fan slightly out and up (`320ms`, `cubic-bezier(0.2, 0.7, 0.2, 1)`). Reduced motion keeps the resting angles, and the focus outline still appears.
 
 ### Compact projects
 
