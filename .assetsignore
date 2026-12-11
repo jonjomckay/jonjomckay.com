@@ -8,3 +8,13 @@
 !/assets/fonts/*.woff2
 !/assets/projects/
 !/assets/projects/*.webp
+!/drafts/
+!/drafts/services.css
+!/drafts/services.js
+!/drafts/websites/
+!/drafts/websites/index.html
+!/drafts/web-apps/
+!/drafts/web-apps/index.html
+!/drafts/screenshots/
+!/drafts/screenshots/*.avif
+!/drafts/screenshots/*.webp
