@@ -1,4 +1,4 @@
-// Retakes the screenshots of the sites in drafts/examples/ that the service
+// Retakes the screenshots of the sites in examples/ that the service
 // pages show: thumbnails in several widths for srcset, and full pages for the
 // viewer. Run with `npm run screenshots`, or `npm run screenshots -- <slug>...`
 // for some sites only. Resizing needs ImageMagick 7 (`magick`).
@@ -8,8 +8,8 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { chromium } from "playwright";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
-const out = `${root}drafts/screenshots/`;
-const pages = ["drafts/websites/index.html", "drafts/web-apps/index.html"];
+const out = `${root}assets/screenshots/`;
+const pages = ["websites/index.html", "apps/index.html"];
 
 // Thumbnail widths match the srcset on the service pages.
 const sites = {
@@ -51,13 +51,13 @@ const sizeOf = (file) => magick("identify", "-format", "%wx%h", file);
 // which leaves gaps inside words. Exact spacing matches a normal browser.
 async function openExample(browser, slug, options) {
   const page = await browser.newPage(options);
-  await page.goto(pathToFileURL(`${root}drafts/examples/${slug}/index.html`).href);
+  await page.goto(pathToFileURL(`${root}examples/${slug}/index.html`).href);
   await page.addStyleTag({ content: "html { text-rendering: geometricPrecision; }" });
   return page;
 }
 
 function writeSource(file, description) {
-  const prompt = `Source: ${description}. Photos are credited in drafts/examples/CREDITS.md.`;
+  const prompt = `Source: ${description}. Photos are credited in examples/CREDITS.md.`;
   writeFileSync(`${file}.json`, `${JSON.stringify({ prompt, createdAt }, null, 2)}\n`);
 }
 
@@ -113,7 +113,7 @@ async function screenshotDetail(browser, slug) {
 const browser = await chromium.launch();
 
 for (const slug of details.filter(wanted)) {
-  const source = `drafts/examples/${slug}/index.html`;
+  const source = `examples/${slug}/index.html`;
   const region = await screenshotDetail(browser, slug);
   for (const width of detailWidths) {
     const file = `${out}${slug}-${width}.avif`;
@@ -126,7 +126,7 @@ for (const slug of details.filter(wanted)) {
 }
 
 for (const [slug, widths] of Object.entries(sites).filter(([slug]) => wanted(slug))) {
-  const source = `drafts/examples/${slug}/index.html`;
+  const source = `examples/${slug}/index.html`;
 
   await screenshot(browser, slug, { width: 1440, height: 1008 }, false);
   for (const width of widths) {
@@ -158,7 +158,7 @@ for (const page of Object.keys(fullSizes).length ? pages : []) {
   for (const [name, size] of Object.entries(fullSizes)) {
     const view = name.endsWith("desktop") ? "desktop" : "phone";
     html = html.replace(
-      new RegExp(`(data-${view}="../screenshots/${name}.webp" data-${view}-size=")\\d+x\\d+`),
+      new RegExp(`(data-${view}="../assets/screenshots/${name}.webp" data-${view}-size=")\\d+x\\d+`),
       `$1${size}`,
     );
   }
