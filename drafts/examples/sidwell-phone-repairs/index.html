@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Repair SP-40817 | Sidwell Phone Repairs</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root { --ink:#1d2125; --grey:#5b646c; --line:#e1e4e7; --line-strong:#c3c9ce; --red:#c8202f; --red-dark:#a81a27; --amber:#c26a00; --amber-ink:#8a4600; --green:#1f7a3a; --surface:#f3f4f5; }
+* { box-sizing:border-box; margin:0; }
+body { font:400 1.0625rem/1.55 "Public Sans", Arial, sans-serif; color:var(--ink); background:#fff; }
+a { color:#0b5cad; }
+img { display:block; max-width:100%; }
+
+.bar { background:var(--red); color:#fff; }
+.bar-in { max-width:72rem; margin:auto; padding:1rem 2rem; display:flex; justify-content:space-between; align-items:center; gap:1rem; }
+.logo { display:flex; align-items:center; gap:.65rem; color:#fff; text-decoration:none; font-weight:700; font-size:1.25rem; }
+.logo i { width:2.1rem; height:2.1rem; background:#fff; color:var(--red); display:grid; place-items:center; border-radius:3px; }
+.logo svg { width:1.2rem; height:1.2rem; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; }
+.bar p { font-size:.9375rem; }
+.bar p a { color:#fff; font-weight:600; }
+.bar .short { display:none; }
+
+.page { max-width:72rem; margin:auto; padding:2.25rem 2rem 4rem; }
+.device { font-weight:600; color:var(--grey); }
+h1 { font-size:2.75rem; line-height:1.15; font-weight:700; letter-spacing:-.01em; margin-top:.2rem; }
+.lede { font-size:1.1875rem; max-width:44rem; margin-top:.6rem; }
+
+.steps { list-style:none; padding:0; display:grid; grid-template-columns:repeat(4,1fr); margin:2.25rem 0 2.5rem; }
+.steps li { position:relative; padding-right:1rem; }
+.steps li:not(:last-child)::after { content:""; position:absolute; top:calc(1.125rem - 3px); left:2.25rem; right:0; height:6px; background:var(--line); }
+.steps li.done::after { background:var(--green); }
+.steps i { position:relative; z-index:1; display:grid; place-items:center; width:2.25rem; height:2.25rem; margin-bottom:.65rem; border-radius:50%; border:2px solid var(--line-strong); background:#fff; color:var(--grey); font-style:normal; font-weight:700; font-size:.9375rem; }
+.steps i svg { width:1.1rem; height:1.1rem; }
+.steps .done i { background:var(--green); border-color:var(--green); color:#fff; }
+.steps .now i { background:var(--amber); border-color:var(--amber); color:#fff; }
+.steps b { display:block; font-weight:600; }
+.steps span { display:block; font-size:.9375rem; color:var(--grey); }
+.steps .now span { color:var(--amber-ink); font-weight:600; }
+
+.approve { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); background:var(--surface); border-radius:6px; overflow:hidden; }
+.approve figure { position:relative; min-height:100%; }
+.approve img { width:100%; height:100%; object-fit:cover; object-position:35% 50%; }
+.approve figcaption { position:absolute; left:.75rem; bottom:.75rem; background:rgba(20,22,24,.72); color:#fff; font-size:.8125rem; padding:.25rem .55rem; border-radius:3px; }
+.decide { padding:2rem 2.25rem 2rem; }
+.decide h2 { font-size:1.5rem; line-height:1.25; }
+.decide p { margin-top:.65rem; }
+table { width:100%; border-collapse:collapse; margin:1.25rem 0 1.5rem; }
+td { padding:.6rem 0; border-bottom:1px solid var(--line-strong); }
+td:last-child { text-align:right; white-space:nowrap; }
+tr.new td { font-weight:600; }
+tfoot td { font-weight:700; font-size:1.125rem; border-bottom:0; padding-bottom:0; }
+.actions { display:flex; flex-wrap:wrap; gap:.75rem; }
+.btn { font:inherit; font-weight:600; padding:.85rem 1.5rem; border:2px solid var(--ink); background:#fff; color:var(--ink); cursor:pointer; border-radius:4px; }
+.btn.go { background:var(--red); border-color:var(--red); color:#fff; }
+.btn.go:hover { background:var(--red-dark); border-color:var(--red-dark); }
+.fine { font-size:.9375rem; color:var(--grey); margin-top:1rem; }
+
+.more { display:grid; grid-template-columns:minmax(0,1fr) 20rem; gap:4rem; margin-top:3.5rem; }
+.more h2 { font-size:1.375rem; margin-bottom:1rem; }
+.log { list-style:none; padding:0; }
+.log li { position:relative; padding:0 0 1.5rem 1.75rem; }
+.log li::before { content:""; position:absolute; left:0; top:.45rem; width:.7rem; height:.7rem; border-radius:50%; background:var(--line-strong); }
+.log li:first-child::before { background:var(--amber); }
+.log li:not(:last-child)::after { content:""; position:absolute; left:calc(.35rem - 1px); top:1.4rem; bottom:.2rem; width:2px; background:var(--line); }
+.log .who { font-weight:600; }
+.log time { color:var(--grey); font-size:.9375rem; margin-left:.4rem; }
+.reply { border-top:1px solid var(--line); padding-top:1.5rem; }
+.reply label { font-weight:600; display:block; margin-bottom:.4rem; }
+.reply textarea { width:100%; font:inherit; border:1px solid #9aa3ab; padding:.65rem .75rem; min-height:5rem; border-radius:4px; }
+.reply .btn { margin-top:.75rem; }
+aside section + section { border-top:1px solid var(--line); margin-top:1.75rem; padding-top:1.75rem; }
+dl { display:grid; gap:.85rem; }
+dt { color:var(--grey); font-size:.875rem; }
+dd { margin:0; }
+
+@media (max-width: 820px) {
+  .bar-in, .page { padding-left:1.25rem; padding-right:1.25rem; }
+  .logo { font-size:1.0625rem; white-space:nowrap; }
+  .bar .long { display:none; }
+  .bar .short { display:inline; }
+  .page { padding-top:1.5rem; }
+  h1 { font-size:2rem; }
+  .lede { font-size:1.0625rem; }
+  .steps { margin:1.75rem 0 2rem; }
+  .steps li { padding-right:.25rem; }
+  .steps b { font-size:.8125rem; line-height:1.3; }
+  .steps span { display:none; }
+  .approve { grid-template-columns:1fr; }
+  .approve img { aspect-ratio:3/2; height:auto; }
+  .decide { padding:1.5rem 1.25rem; }
+  .actions .btn { flex:1 1 100%; }
+  .more { grid-template-columns:1fr; gap:2.5rem; margin-top:2.5rem; }
+}
+</style>
+</head>
+<body>
+<header class="bar"><div class="bar-in">
+  <a class="logo" href="#"><i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18h3"/></svg></i>Sidwell Phone Repairs</a>
+  <p><span class="long">Questions about your repair? Call </span><a href="tel:01632960731"><span class="short">Call</span><span class="long">01632 960 731</span></a></p>
+</div></header>
+<main class="page">
+  <p class="device">iPhone 13 screen repair · SP-40817</p>
+  <h1>Waiting for your approval</h1>
+  <p class="lede">Ravi found a problem with the battery while fitting your new screen. Please approve or decline the extra work so we can finish your phone.</p>
+
+  <ol class="steps" aria-label="Repair progress">
+    <li class="done"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></i><b>Received</b><span>Tue 8 Dec</span></li>
+    <li class="done"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></i><b>Checked</b><span>Wed 9 Dec</span></li>
+    <li class="now" aria-current="step"><i>3</i><b>Repairing</b><span>Waiting for you</span></li>
+    <li><i>4</i><b>Ready to collect</b><span>Est. Mon 14 Dec</span></li>
+  </ol>
+
+  <section class="approve" aria-labelledby="extra">
+    <figure><img src="images/bench.jpg" alt="Your phone opened up on the repair mat, with the old battery on the left"><figcaption>On the bench, Thu 10 Dec</figcaption></figure>
+    <div class="decide">
+      <h2 id="extra">Extra work: battery replacement</h2>
+      <p>The new screen is fitted and working. With the phone open, Ravi found the battery is slightly swollen and holds 71% of its original charge.</p>
+      <p>A swollen battery can push the new screen out of its frame, so we recommend replacing it now.</p>
+      <table>
+        <tbody>
+          <tr><td>Screen replacement (approved 8 Dec)</td><td>£139.00</td></tr>
+          <tr class="new"><td>Battery replacement</td><td>£59.00</td></tr>
+        </tbody>
+        <tfoot><tr><td>Total if approved</td><td>£198.00</td></tr></tfoot>
+      </table>
+      <div class="actions"><button class="btn go">Approve battery, £59</button><button class="btn">Decline</button></div>
+      <p class="fine">If you decline, we’ll finish the screen repair and refit your current battery. You pay when you collect. <a href="#">Ask us to call you</a></p>
+    </div>
+  </section>
+
+  <div class="more">
+    <section aria-labelledby="updates">
+      <h2 id="updates">Updates</h2>
+      <ol class="log">
+        <li><p><span class="who">Ravi</span><time>Thu 10 Dec, 4:48pm</time></p><p>Screen fitted and tested. Found the battery issue, quote above.</p></li>
+        <li><p><span class="who">You</span><time>Wed 9 Dec, 10:30am</time></p><p>Thanks. Can you keep the case and SIM tray with it?</p></li>
+        <li><p><span class="who">Ravi</span><time>Wed 9 Dec, 10:12am</time></p><p>Checked over. Screen cracked, Face ID working. Part arrives tomorrow.</p></li>
+        <li><p><span class="who">Sidwell Street</span><time>Tue 8 Dec, 2:05pm</time></p><p>Booked in.</p></li>
+      </ol>
+      <form class="reply" onsubmit="return false"><label for="msg">Send a message</label><textarea id="msg"></textarea><button class="btn">Send</button></form>
+    </section>
+
+    <aside>
+      <section aria-labelledby="col">
+        <h2 id="col">Collection</h2>
+        <dl>
+          <div><dt>Estimated ready</dt><dd>Monday 14 December, after 2pm</dd></div>
+          <div><dt>Shop</dt><dd>41 Sidwell Street, Exeter EX4 6NS</dd></div>
+          <div><dt>Opening hours</dt><dd>Mon–Sat 9am–5:30pm</dd></div>
+        </dl>
+        <p class="fine">We’ll text you when it’s ready. Bring this reference or photo ID.</p>
+      </section>
+      <section aria-labelledby="dev">
+        <h2 id="dev">Your device</h2>
+        <dl>
+          <div><dt>Device</dt><dd>iPhone 13, midnight</dd></div>
+          <div><dt>IMEI</dt><dd>ending 4471</dd></div>
+          <div><dt>Fault reported</dt><dd>Cracked screen after a drop</dd></div>
+          <div><dt>Left with us</dt><dd>Phone, case, SIM tray</dd></div>
+        </dl>
+      </section>
+    </aside>
+  </div>
+</main>
+</body>
+</html>

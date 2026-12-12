@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="shot-viewport" content="1280x800">
+<title>Thursday 17 December | Moorland Coaches</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root {
+  --brand:#7a1c2c; --brand-dark:#5f1522;
+  --ink:#161b22; --muted:#5a6470; --line:#e1e5ea; --ground:#f6f7f9;
+  --ok:#17703d; --warn:#8f4700; --warn-bg:#fff5e5;
+}
+* { box-sizing:border-box; margin:0; }
+body { font:400 .875rem/1.45 "Overpass", Arial, sans-serif; color:var(--ink); background:#fff; font-variant-numeric:tabular-nums; }
+a { color:inherit; }
+img { display:block; }
+button { font:inherit; color:inherit; cursor:pointer; }
+svg.i { width:1rem; height:1rem; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; flex:none; }
+
+.wrap { max-width:56rem; margin:0 auto; padding:0 1.5rem; }
+/* The area the service page shows: the app bar and today's trips. */
+.shot { position:absolute; top:0; left:calc(50% - 28.5rem); width:57rem; height:42.75rem; pointer-events:none; }
+
+.bar { background:var(--brand); color:#fff; }
+.bar .wrap { height:3.5rem; display:flex; align-items:center; gap:2rem; }
+.logo { font-weight:700; font-size:1rem; text-decoration:none; }
+.tabs { display:flex; gap:1.5rem; height:100%; }
+.tabs a { display:flex; align-items:center; text-decoration:none; color:#f0d5da; border-bottom:2px solid transparent; padding-top:2px; }
+.tabs a[aria-current] { color:#fff; font-weight:600; border-color:#fff; }
+.me { margin-left:auto; display:flex; align-items:center; gap:.5rem; color:#f0d5da; }
+.me span { width:1.75rem; height:1.75rem; border-radius:50%; background:#fff; color:var(--brand); display:grid; place-items:center; font-weight:700; font-size:.75rem; padding-top:1px; }
+
+.head { display:flex; align-items:center; gap:1rem; padding:1.75rem 0 1.25rem; }
+.step { display:flex; gap:.25rem; }
+.step button { width:2rem; height:2rem; display:grid; place-items:center; border:1px solid var(--line); border-radius:6px; background:#fff; }
+h1 { font-size:1.375rem; line-height:1.2; font-weight:700; }
+.head p { color:var(--muted); }
+.head p b { color:var(--warn); font-weight:600; }
+.new { margin-left:auto; display:flex; align-items:center; gap:.4rem; height:2.25rem; padding:0 .9rem; border:0; border-radius:6px; background:var(--brand); color:#fff; font-weight:600; }
+.new:hover { background:var(--brand-dark); }
+
+table { width:100%; border-collapse:collapse; table-layout:fixed; }
+col.c-time { width:4.5rem; } col.c-coach { width:8rem; } col.c-driver { width:12rem; } col.c-state { width:9rem; }
+th { text-align:left; font-weight:500; color:var(--muted); font-size:.8125rem; padding:.5rem .75rem; border-bottom:1px solid var(--line); }
+td { padding:.75rem; border-bottom:1px solid var(--line); vertical-align:middle; }
+th:first-child, td:first-child { padding-left:0; }
+th:last-child, td:last-child { padding-right:0; text-align:right; }
+.time { font-weight:700; font-size:.9375rem; }
+.trip b { display:block; font-weight:600; }
+.trip span, .seats { color:var(--muted); font-size:.8125rem; }
+.coach b { font-weight:600; }
+.driver { display:flex; align-items:center; gap:.6rem; }
+.driver img { width:1.75rem; height:1.75rem; border-radius:50%; object-fit:cover; }
+.state { display:inline-flex; align-items:center; gap:.3rem; color:var(--muted); white-space:nowrap; }
+.state.out { color:var(--ok); font-weight:500; }
+tr.gap td { background:var(--warn-bg); }
+tr.gap td:first-child { box-shadow:-1.5rem 0 0 var(--warn-bg); }
+tr.gap td:last-child { box-shadow:1.5rem 0 0 var(--warn-bg); }
+.none { display:flex; align-items:center; gap:.4rem; color:var(--warn); font-weight:600; }
+.choose { height:2rem; padding:0 .75rem; border:1px solid var(--warn); border-radius:6px; background:#fff; color:var(--warn); font-weight:600; }
+
+tr.section th { text-align:left; padding:1.75rem 0 .5rem; color:var(--ink); font-size:.9375rem; font-weight:700; }
+
+@media (max-width:50rem) {
+  .shot { display:none; }
+  .tabs { display:none; }
+  .head { flex-wrap:wrap; }
+  thead { display:none; }
+  tr { display:grid; grid-template-columns:4rem 1fr; gap:.25rem .75rem; padding:.75rem 0; border-bottom:1px solid var(--line); }
+  td { border:0; padding:0 !important; text-align:left !important; }
+  td:nth-child(n+3) { grid-column:2; }
+}
+</style>
+</head>
+<body>
+<div class="shot" data-shot aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+</svg>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="#">Moorland Coaches</a>
+    <nav class="tabs" aria-label="Sections">
+      <a href="#" aria-current="page">Today</a>
+      <a href="#">Bookings</a>
+      <a href="#">Coaches</a>
+      <a href="#">Drivers</a>
+    </nav>
+    <div class="me">Sian Ward <span aria-hidden="true">SW</span></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="head">
+    <div class="step">
+      <button type="button" aria-label="Wednesday 16 December"><svg class="i"><use href="#i-left"/></svg></button>
+      <button type="button" aria-label="Friday 18 December"><svg class="i"><use href="#i-right"/></svg></button>
+    </div>
+    <div>
+      <h1>Thursday 17 December</h1>
+      <p>6 trips today, <b>1 needs a driver</b></p>
+    </div>
+    <button class="new" type="button"><svg class="i"><use href="#i-plus"/></svg>New booking</button>
+  </div>
+
+  <table>
+    <colgroup><col class="c-time"><col><col class="c-coach"><col class="c-driver"><col class="c-state"></colgroup>
+    <thead><tr><th>Leaves</th><th>Trip</th><th>Coach</th><th>Driver</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr>
+        <td class="time">07:20</td>
+        <td class="trip"><b>Teign School</b><span>School run, Bovey Tracey</span></td>
+        <td class="coach"><b>Coach 27</b><div class="seats">57 seats</div></td>
+        <td><div class="driver"><img src="images/endacott.jpg" alt="">Dave Endacott</div></td>
+        <td><span class="state out"><svg class="i"><use href="#i-check"/></svg>Left 07:18</span></td>
+      </tr>
+      <tr>
+        <td class="time">08:30</td>
+        <td class="trip"><b>Eden Project</b><span>Ashburton WI, 44 people</span></td>
+        <td class="coach"><b>Coach 31</b><div class="seats">53 seats</div></td>
+        <td><div class="driver"><img src="images/stoneman.jpg" alt="">Hannah Stoneman</div></td>
+        <td><span class="state out"><svg class="i"><use href="#i-check"/></svg>Left 08:34</span></td>
+      </tr>
+      <tr>
+        <td class="time">10:00</td>
+        <td class="trip"><b>Exeter Airport</b><span>From Bovey Castle, 9 people</span></td>
+        <td class="coach"><b>Minibus 6</b><div class="seats">16 seats</div></td>
+        <td><div class="driver"><img src="images/chudleigh.jpg" alt="">Gareth Chudleigh</div></td>
+        <td><span class="state">Due out</span></td>
+      </tr>
+      <tr class="gap">
+        <td class="time">12:15</td>
+        <td class="trip"><b>Dartmouth</b><span>Over-60s Christmas lunch</span></td>
+        <td class="coach"><b>Coach 22</b><div class="seats">49 seats</div></td>
+        <td><div class="none"><svg class="i"><use href="#i-alert"/></svg>No driver yet</div></td>
+        <td><button class="choose" type="button">Choose a driver</button></td>
+      </tr>
+      <tr class="section"><th colspan="5">This evening</th></tr>
+      <tr>
+        <td class="time">18:00</td>
+        <td class="trip"><b>Theatre Royal Plymouth</b><span>Panto from Newton Abbot</span></td>
+        <td class="coach"><b>Coach 19</b><div class="seats">53 seats</div></td>
+        <td><div class="driver"><img src="images/luscombe.jpg" alt="">Josh Luscombe</div></td>
+        <td><span class="state">Due out</span></td>
+      </tr>
+      <tr>
+        <td class="time">19:30</td>
+        <td class="trip"><b>Sandy Park, Exeter</b><span>Staff Christmas party, 38 people</span></td>
+        <td class="coach"><b>Coach 27</b><div class="seats">57 seats</div></td>
+        <td><div class="driver"><img src="images/endacott.jpg" alt="">Dave Endacott</div></td>
+        <td><span class="state">Due out</span></td>
+      </tr>
+    </tbody>
+  </table>
+</main>
+</body>
+</html>

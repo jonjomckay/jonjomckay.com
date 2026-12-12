@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Wheel throwing for beginners | Mudlark Pottery, Totnes</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root { --ink:#1b1d22; --grey:#5f6470; --line:#e2e4e9; --blue:#2047a6; --blue-dark:#183a8a; --blue-tint:#eef2fb; }
+* { box-sizing:border-box; margin:0; }
+body { font:400 1rem/1.5 "Familjen Grotesk", "Helvetica Neue", Arial, sans-serif; color:var(--ink); background:#fff; }
+a { color:inherit; }
+img { display:block; max-width:100%; }
+button { font:inherit; color:inherit; }
+
+.site { border-bottom:1px solid var(--line); }
+.site-in { max-width:72.5rem; margin:auto; padding:0 1.5rem; height:4.5rem; display:flex; align-items:center; gap:2.5rem; }
+.logo { font-size:1.5rem; font-weight:700; letter-spacing:-.02em; text-decoration:none; }
+.site nav { display:flex; gap:1.75rem; }
+.site nav a { text-decoration:none; color:var(--grey); }
+.site nav a[aria-current] { color:var(--ink); font-weight:600; }
+.site .where { margin-left:auto; color:var(--grey); font-size:.9375rem; }
+
+.class { position:relative; max-width:72.5rem; margin:auto; padding:2rem 1.5rem 0; display:grid; grid-template-columns:27.5rem minmax(0, 1fr); gap:3.5rem; }
+/* The area the service page shows: the booking column and the edge of the photo. */
+.shot { position:absolute; top:.25rem; left:-.5rem; width:52rem; height:39rem; pointer-events:none; }
+
+h1 { font-size:2rem; line-height:1.12; font-weight:600; letter-spacing:-.015em; }
+.meta { margin-top:.6rem; color:var(--grey); }
+.meta b { color:var(--ink); font-weight:600; }
+
+fieldset { border:0; padding:0; margin:1.75rem 0 0; }
+legend { font-weight:600; margin-bottom:.6rem; }
+.dates { display:grid; gap:.5rem; }
+.date { display:grid; grid-template-columns:1.25rem 1fr auto; align-items:center; gap:.75rem; padding:.8rem 1rem; border:1px solid var(--line); border-radius:6px; cursor:pointer; }
+.date input { appearance:none; width:1.1rem; height:1.1rem; border:1.5px solid #9aa0ab; border-radius:50%; margin:0; }
+.date input:checked { border:5px solid var(--blue); }
+.date b { font-weight:600; }
+.date span { color:var(--grey); }
+.date small { font-size:.9375rem; color:var(--grey); }
+.date:has(input:checked) { border-color:var(--blue); background:var(--blue-tint); box-shadow:inset 0 0 0 1px var(--blue); }
+.date:has(input:checked) small { color:var(--blue); font-weight:600; }
+.date.full { color:#9aa0ab; cursor:default; }
+.date.full b, .date.full span { color:#9aa0ab; }
+.date.full input { border-color:#d2d5db; }
+
+.people { display:flex; align-items:center; justify-content:space-between; margin-top:1.5rem; }
+.people label { font-weight:600; }
+.step { display:flex; align-items:center; border:1px solid var(--line); border-radius:6px; }
+.step button { width:2.5rem; height:2.5rem; border:0; background:none; font-size:1.25rem; line-height:1; cursor:pointer; }
+.step output { width:2rem; text-align:center; font-weight:600; }
+
+.sum { margin-top:1.5rem; padding-top:1rem; border-top:1px solid var(--line); display:grid; grid-template-columns:1fr auto; row-gap:.25rem; }
+.sum dd { margin:0; text-align:right; font-variant-numeric:tabular-nums; }
+.sum .now { font-weight:600; font-size:1.125rem; }
+.sum .later { color:var(--grey); }
+
+.pay { margin-top:1.25rem; width:100%; height:3.25rem; border:0; border-radius:6px; background:var(--blue); color:#fff; font-weight:600; font-size:1.0625rem; cursor:pointer; }
+.pay:hover { background:var(--blue-dark); }
+.terms { margin-top:.75rem; font-size:.875rem; color:var(--grey); }
+
+.photo img { width:100%; height:44rem; object-fit:cover; object-position:30% 40%; border-radius:4px; }
+
+.about { max-width:72.5rem; margin:3.5rem auto 0; padding:0 1.5rem; display:grid; grid-template-columns:27.5rem minmax(0, 1fr); gap:3.5rem; }
+.about h2 { font-size:1.375rem; font-weight:600; }
+.about p + p { margin-top:.9rem; }
+.about ul { padding-left:1.1rem; color:var(--grey); }
+.about li + li { margin-top:.35rem; }
+
+footer { max-width:72.5rem; margin:4rem auto 0; padding:1.5rem 1.5rem 3rem; border-top:1px solid var(--line); color:var(--grey); font-size:.9375rem; display:flex; gap:2rem; flex-wrap:wrap; }
+
+@media (max-width:56rem) {
+  .site-in { gap:1.25rem; }
+  .site nav { display:none; }
+  .class, .about { grid-template-columns:1fr; gap:1.75rem; }
+  .shot { display:none; }
+  .photo { order:-1; }
+  .photo img { height:18rem; }
+}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="site-in">
+    <a class="logo" href="#">mudlark</a>
+    <nav aria-label="Main">
+      <a href="#" aria-current="page">Classes</a>
+      <a href="#">Open studio</a>
+      <a href="#">Shop</a>
+      <a href="#">Visit</a>
+    </nav>
+    <p class="where">The Old Dairy, Totnes</p>
+  </div>
+</header>
+
+<main>
+  <section class="class" aria-labelledby="class-title">
+    <div class="shot" data-shot></div>
+    <form class="book" action="#">
+      <h1 id="class-title">Wheel throwing for beginners</h1>
+      <p class="meta"><b>£68</b> a person · 3 hours · clay and firing included</p>
+
+      <fieldset>
+        <legend>Choose a date</legend>
+        <div class="dates">
+          <label class="date full"><input type="radio" name="date" disabled><span><b>Sat 9 January</b> &nbsp;10am–1pm</span><small>Full</small></label>
+          <label class="date"><input type="radio" name="date" checked><span><b>Sat 16 January</b> &nbsp;10am–1pm</span><small>3 places left</small></label>
+          <label class="date"><input type="radio" name="date"><span><b>Thu 21 January</b> &nbsp;6–9pm</span><small>5 places left</small></label>
+        </div>
+      </fieldset>
+
+      <div class="people">
+        <label for="people">People</label>
+        <div class="step"><button type="button" aria-label="One fewer">−</button><output id="people">2</output><button type="button" aria-label="One more">+</button></div>
+      </div>
+
+      <dl class="sum">
+        <dt class="now">Deposit today</dt><dd class="now">£40.00</dd>
+        <dt class="later">Pay at the studio</dt><dd class="later">£96.00</dd>
+      </dl>
+
+      <button class="pay" type="submit">Pay £40 deposit</button>
+      <p class="terms">Cancel up to 7 days before and we’ll refund your deposit.</p>
+    </form>
+
+    <figure class="photo">
+      <img src="images/wheel-class.jpg" alt="A teacher’s hands guiding a student’s on the wheel" width="1600" height="1840">
+    </figure>
+  </section>
+
+  <section class="about">
+    <h2>What you’ll do</h2>
+    <div>
+      <p>Kerensa teaches you to centre clay, open it up and pull the walls into a bowl or cup. Most people make three or four pieces and keep the two they like best.</p>
+      <p>We trim, glaze and fire your pieces for you. They’re ready to collect about three weeks later.</p>
+      <ul>
+        <li>Aprons and tools provided. Wear something you don’t mind getting muddy.</li>
+        <li>Up to 6 people, aged 16 and over.</li>
+        <li>Tea, coffee and cake at half time.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>Mudlark Pottery, The Old Dairy, Ticklemore Street, Totnes</span>
+  <a href="#">01632 960 738</a>
+  <a href="#">Open studio times</a>
+</footer>
+</body>
+</html>

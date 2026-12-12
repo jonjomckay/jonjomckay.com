@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Longway Supply | Outdoor clothing and kit, Okehampton</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root { --ink:#1b1b1b; --grey:#6a6a6a; --line:#e3e3e3; --orange:#e8561c; --bg2:#f5f5f3; }
+* { box-sizing:border-box; margin:0; }
+body { font:400 1rem/1.5 Barlow, Arial, sans-serif; color:var(--ink); background:#fff; }
+a { color:inherit; text-decoration:none; }
+img { display:block; max-width:100%; }
+.cond { font-family:"Barlow Condensed", sans-serif; text-transform:uppercase; }
+.icon { width:1.4rem; height:1.4rem; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+.promo { background:var(--ink); color:#fff; font-size:.875rem; text-align:center; padding:.5rem 1rem; }
+.top { display:grid; grid-template-columns:auto minmax(0,36rem) 1fr; gap:2rem; align-items:center; padding:.9rem clamp(1rem,3vw,2.5rem); }
+.logo { display:flex; align-items:center; gap:.55rem; font:800 1.7rem/1 "Barlow Condensed"; text-transform:uppercase; letter-spacing:.01em; }
+.logo svg { width:2.2rem; height:2.2rem; }
+.search { display:flex; align-items:center; gap:.5rem; border:1px solid #bdbdbd; padding:0 .8rem; border-radius:2px; }
+.search input { flex:1; border:0; font:inherit; padding:.65rem 0; min-width:0; outline:0; }
+.acts { justify-self:end; display:flex; gap:1.4rem; align-items:center; font-size:.9375rem; }
+.acts a { display:flex; align-items:center; gap:.35rem; }
+.count { background:var(--orange); color:#fff; font-size:.75rem; font-weight:600; border-radius:99px; padding:0 .4rem; }
+.cats { display:flex; gap:2rem; padding:.7rem clamp(1rem,3vw,2.5rem); border-top:1px solid var(--line); border-bottom:1px solid var(--line); font:600 1.05rem "Barlow Condensed"; text-transform:uppercase; letter-spacing:.03em; overflow-x:auto; white-space:nowrap; }
+.cats .sale { color:var(--orange); }
+.hero { position:relative; height:min(70vh,40rem); min-height:24rem; }
+.hero img { width:100%; height:100%; object-fit:cover; object-position:50% 35%; }
+.hero-box { position:absolute; left:clamp(1rem,3vw,2.5rem); bottom:clamp(1rem,4vw,3rem); background:#fff; padding:1.6rem 1.8rem; max-width:27rem; }
+h1 { font:800 clamp(2.4rem,4.5vw,3.6rem)/.95 "Barlow Condensed"; text-transform:uppercase; }
+.hero-box p { margin:.7rem 0 1.1rem; color:#333; }
+.btn { display:inline-block; background:var(--ink); color:#fff; font:700 1.05rem "Barlow Condensed"; text-transform:uppercase; letter-spacing:.05em; padding:.7rem 1.3rem; }
+.wrap { padding:clamp(2.5rem,5vw,4rem) clamp(1rem,3vw,2.5rem) 0; }
+.head { display:flex; justify-content:space-between; align-items:baseline; margin-bottom:1.1rem; }
+h2 { font:800 clamp(1.7rem,2.6vw,2.2rem)/1 "Barlow Condensed"; text-transform:uppercase; }
+.head a { text-decoration:underline; text-underline-offset:.2em; }
+.tiles { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1rem; }
+.tile img { width:100%; aspect-ratio:4/5; object-fit:cover; }
+.tile span { display:block; font:700 1.25rem "Barlow Condensed"; text-transform:uppercase; margin-top:.5rem; }
+.products { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1.5rem 1rem; }
+.product .pic { position:relative; background:var(--bg2); }
+.product img { width:100%; aspect-ratio:1; object-fit:cover; }
+.tag { position:absolute; top:.6rem; left:.6rem; background:#fff; font-size:.75rem; font-weight:600; padding:.15rem .45rem; }
+.tag.sale { background:var(--orange); color:#fff; }
+.product h3 { font-weight:500; font-size:1rem; margin-top:.6rem; }
+.brand { color:var(--grey); font-size:.875rem; }
+.price { font-weight:600; margin-top:.15rem; }
+.price s { color:var(--grey); font-weight:400; margin-left:.3rem; }
+.stars { font-size:.8125rem; color:var(--grey); }
+.stars b { color:var(--ink); letter-spacing:.05em; }
+.shop { display:grid; grid-template-columns:1fr 1fr; margin-top:clamp(2.5rem,5vw,4rem); background:var(--bg2); }
+.shop img { width:100%; height:100%; max-height:34rem; object-fit:cover; object-position:50% 60%; }
+.shop > div { padding:clamp(1.5rem,5vw,4rem); align-self:center; }
+.shop ul { list-style:none; padding:0; margin:1.2rem 0 1.5rem; }
+.shop li { padding:.65rem 0; border-top:1px solid #d6d6d2; }
+.shop li b { display:block; }
+footer { background:var(--ink); color:#cfcfcf; padding:3rem clamp(1rem,3vw,2.5rem) 2rem; display:grid; grid-template-columns:repeat(3,1fr) 1.4fr; gap:2rem; font-size:.9375rem; }
+footer h3 { color:#fff; font:700 1.1rem "Barlow Condensed"; text-transform:uppercase; letter-spacing:.04em; margin-bottom:.6rem; }
+footer li { list-style:none; padding:.15rem 0; }
+footer ul { padding:0; }
+footer form { display:flex; margin-top:.6rem; }
+footer input { flex:1; min-width:0; font:inherit; padding:.6rem .7rem; border:0; }
+footer button { font:700 1rem "Barlow Condensed"; text-transform:uppercase; background:var(--orange); color:#fff; border:0; padding:0 1rem; }
+@media (max-width: 860px) {
+  .top { grid-template-columns:1fr auto; gap:.8rem; }
+  .search { grid-column:1/-1; grid-row:2; }
+  .acts .hide-sm { display:none; }
+  .cats { gap:1.3rem; }
+  .hero { height:auto; min-height:0; }
+  .hero img { height:17rem; }
+  .hero-box { position:static; max-width:none; padding:1.3rem 1rem 0; }
+  .tiles, .products { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .shop { grid-template-columns:1fr; }
+  .shop img { height:15rem; }
+  footer { grid-template-columns:1fr 1fr; }
+  footer > div:last-child { grid-column:1/-1; }
+}
+</style>
+</head>
+<body>
+<p class="promo">Free UK delivery over £60 · Click and collect from Okehampton, usually ready in 2 hours</p>
+<header class="top">
+  <a class="logo" href="#"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M2 34 15 12l7 11 5-7 11 18Z" fill="#1b1b1b"/><path d="M15 12l3.5 5.5-3.5-1.5-3.5 2z" fill="#fff"/></svg>Longway Supply</a>
+  <form class="search" role="search" onsubmit="return false"><svg class="icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input aria-label="Search the shop" placeholder="Search for boots, waterproofs, tents"></form>
+  <nav class="acts" aria-label="Account">
+    <a class="hide-sm" href="#">Our shop</a>
+    <a class="hide-sm" href="#"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg>Account</a>
+    <a href="#" aria-label="Basket, 2 items"><svg class="icon" viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12H6.2Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="count">2</span></a>
+  </nav>
+</header>
+<nav class="cats" aria-label="Categories"><a href="#">New in</a><a href="#">Waterproofs</a><a href="#">Insulation</a><a href="#">Footwear</a><a href="#">Packs</a><a href="#">Camping</a><a href="#">Cooking</a><a href="#">Navigation</a><a href="#">Hire</a><a class="sale" href="#">Sale</a></nav>
+<main>
+  <section class="hero">
+    <img src="images/coast-hero.jpg" alt="A walker with a red pack cover on a grassy coast path">
+    <div class="hero-box">
+      <h1>Winter walking kit</h1>
+      <p>Waterproofs, warm layers and boots for short days on Dartmoor and the coast path.</p>
+      <a class="btn" href="#">Shop winter walking</a>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="head"><h2>Shop by category</h2></div>
+    <div class="tiles">
+      <a class="tile" href="#"><img src="images/pack-blue.jpg" alt="A blue trekking pack with walking poles" loading="lazy"><span>Packs</span></a>
+      <a class="tile" href="#"><img src="images/boots.jpg" alt="A pair of tan leather boots" style="object-position:40% 50%" loading="lazy"><span>Footwear</span></a>
+      <a class="tile" href="#"><img src="images/sleep.jpg" alt="A sleeping mat and pillow inside a tent" loading="lazy"><span>Sleeping</span></a>
+      <a class="tile" href="#"><img src="images/stove.jpg" alt="A camping stove and pot by a lake" loading="lazy"><span>Cooking</span></a>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="head"><h2>Popular this week</h2><a href="#">View all</a></div>
+    <div class="products">
+      <a class="product" href="#"><div class="pic"><img src="images/pack-black.jpg" alt="Black 20 litre daypack" style="object-position:50% 45%" loading="lazy"></div><h3>Rambler 20L daypack</h3><p class="brand">Longway</p><p class="price">£42.00</p><p class="stars"><b>★★★★★</b> 38 reviews</p></a>
+      <a class="product" href="#"><div class="pic"><span class="tag sale">Sale</span><img src="images/pack-camo.jpg" alt="Waterproof roll-top pack in grey camo" style="object-position:50% 35%" loading="lazy"></div><h3>Roll-top 28L waterproof pack</h3><p class="brand">Longway</p><p class="price">£96.00<s>£120.00</s></p><p class="stars"><b>★★★★☆</b> 12 reviews</p></a>
+      <a class="product" href="#"><div class="pic"><span class="tag">Hire or buy</span><img src="images/pack-forest.jpg" alt="Large green trekking pack in a forest" style="object-position:50% 55%" loading="lazy"></div><h3>Trek 60+10 pack</h3><p class="brand">Longway</p><p class="price">£185.00</p><p class="stars"><b>★★★★★</b> 21 reviews</p></a>
+      <a class="product" href="#"><div class="pic"><img src="images/stove-lantern.jpg" alt="A gas lantern and coffee pot on a camp table" style="object-position:50% 60%" loading="lazy"></div><h3>Camp lantern, gas</h3><p class="brand">Longway</p><p class="price">£39.00</p><p class="stars"><b>★★★★☆</b> 7 reviews</p></a>
+    </div>
+  </section>
+
+  <section class="shop">
+    <img src="images/coast-pack.jpg" alt="A canvas pack resting on a clifftop above the sea" loading="lazy">
+    <div>
+      <h2>The shop in Okehampton</h2>
+      <p style="margin-top:.8rem">12 Fore Street, at the edge of Dartmoor. Open Monday to Saturday 9am–5:30pm, Sunday 10am–4pm.</p>
+      <ul>
+        <li><b>Boot and pack fitting</b>Free, no appointment needed. Allow 30 minutes for boots.</li>
+        <li><b>Kit hire</b>Tents, stoves and packs from £8 a day. Popular for Ten Tors training.</li>
+        <li><b>Repairs</b>We send zips and seams to a local repairer and call you when it’s back.</li>
+      </ul>
+      <a class="btn" href="#">Directions and opening hours</a>
+    </div>
+  </section>
+</main>
+<footer>
+  <div><h3>Help</h3><ul><li><a href="#">Delivery</a></li><li><a href="#">Returns</a></li><li><a href="#">Click and collect</a></li><li><a href="#">Contact us</a></li></ul></div>
+  <div><h3>Shop</h3><ul><li><a href="#">Gift cards</a></li><li><a href="#">Kit hire</a></li><li><a href="#">Group and school orders</a></li></ul></div>
+  <div><h3>About</h3><ul><li><a href="#">Our shop</a></li><li><a href="#">Jobs</a></li><li><a href="#">Privacy</a></li></ul></div>
+  <div><h3>Newsletter</h3><p>New stock, sale dates and the occasional route idea.</p><form onsubmit="return false"><input type="email" placeholder="Email address" aria-label="Email address"><button>Sign up</button></form></div>
+</footer>
+</body>
+</html>

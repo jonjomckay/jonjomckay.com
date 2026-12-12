@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="shot-viewport" content="1200x900">
+<title>Walks | Wednesday Walkers</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root {
+  --ink:#1c1d1a; --muted:#5d5f58; --line:#e4e3de; --bg:#fff;
+  --accent:#c2410c; --accent-dark:#9a3412; --going:#1d7340;
+}
+* { box-sizing:border-box; margin:0; }
+body { font:400 1.125rem/1.4 "Nunito", Arial, sans-serif; color:var(--ink); background:#20231d; }
+img { display:block; }
+button { font:inherit; cursor:pointer; }
+svg.i { width:1em; height:1em; fill:none; stroke:currentColor; stroke-width:2.5; stroke-linecap:round; stroke-linejoin:round; flex:none; }
+
+/* Desktop: the app on a phone, held on a walk. The photo is the area the
+   service pages show; the screen is mapped onto the phone by the script below. */
+.stage { position:relative; width:100%; max-width:1200px; aspect-ratio:4 / 3; margin:0 auto; overflow:hidden; }
+.stage > .photo { position:absolute; inset:0; width:100%; height:100%; }
+.screen { position:absolute; left:0; top:0; width:390px; height:844px; transform-origin:0 0; border-radius:45px; overflow:hidden; background:var(--bg); }
+/* The light on the phone in the photo: brighter at the top, warmer and darker lower down. */
+.screen::after { content:""; position:absolute; inset:0; pointer-events:none; mix-blend-mode:multiply;
+  background:linear-gradient(to bottom, rgb(250 249 245) 0%, rgb(248 245 239) 20%, rgb(245 240 231) 40%, rgb(240 233 220) 60%, rgb(232 222 205) 78%, rgb(216 203 184) 100%); }
+.status { position:relative; height:47px; display:flex; align-items:center; justify-content:space-between; padding:6px 30px 0 38px; font-weight:700; font-size:16px; }
+.notch { position:absolute; left:116px; top:0; width:158px; height:35px; background:#121212; border-radius:0 0 21px 21px; }
+.sys { display:flex; gap:5px; font-size:17px; }
+.sys svg { stroke-width:2.75; }
+
+/* The app */
+.app-head { padding:10px 20px 12px; border-bottom:1px solid var(--line); }
+.app-head h1 { font-size:32px; font-weight:800; line-height:1.1; letter-spacing:-.01em; }
+.app-head p { font-size:15px; color:var(--muted); margin-top:2px; }
+.walks { list-style:none; padding:0; }
+.walk { padding:14px 20px 16px; border-bottom:1px solid var(--line); }
+.when { font-size:14px; font-weight:800; color:var(--accent); }
+.walk h2 { font-size:21px; font-weight:800; line-height:1.15; margin-top:1px; }
+.where { font-size:15px; color:var(--muted); margin-top:1px; }
+.going { display:flex; align-items:center; gap:8px; margin-top:10px; }
+.faces { display:flex; }
+.faces img { width:30px; height:30px; border-radius:50%; border:2px solid #fff; object-fit:cover; }
+.faces img + img { margin-left:-9px; }
+.going b { font-size:15px; font-weight:700; }
+.you { display:flex; align-items:center; justify-content:center; gap:8px; height:44px; margin-top:12px; border-radius:10px; background:#e7f3eb; color:var(--going); font-size:16px; font-weight:800; }
+.join { width:100%; height:44px; margin-top:12px; border:0; border-radius:10px; background:var(--accent); color:#fff; font-size:16px; font-weight:800; }
+.feedback { padding:18px; text-align:center; font-size:15px; color:var(--muted); }
+.feedback a { color:var(--accent-dark); font-weight:800; }
+
+/* Phones: just the app. */
+@media (max-width:700px) {
+  body { background:var(--bg); }
+  .stage { aspect-ratio:auto; max-width:none; overflow:visible; }
+  .stage > .photo, .status { display:none; }
+  .screen { position:static; width:auto; height:auto; transform:none !important; border-radius:0; }
+  .screen::after { display:none; }
+}
+</style>
+</head>
+<body>
+<div class="stage" data-shot>
+  <img class="photo" src="images/hand.jpg" alt="">
+  <div class="screen">
+    <div class="status" aria-hidden="true">
+      <span>10:12</span>
+      <span class="notch"></span>
+      <span class="sys"><svg class="i" viewBox="0 0 24 24"><path d="M2 20h.01"/><path d="M7 20v-4"/><path d="M12 20v-8"/><path d="M17 20V8"/><path d="M22 4v16"/></svg><svg class="i" viewBox="0 0 24 24"><path d="M12 20h.01"/><path d="M2 8.82a15 15 0 0 1 20 0"/><path d="M5 12.859a10 10 0 0 1 14 0"/><path d="M8.5 16.429a5 5 0 0 1 7 0"/></svg><svg class="i" viewBox="0 0 24 24"><rect width="16" height="10" x="2" y="7" rx="2" ry="2"/><line x1="22" x2="22" y1="11" y2="13"/><line x1="6" x2="6" y1="11" y2="13"/><line x1="10" x2="10" y1="11" y2="13"/><line x1="14" x2="14" y1="11" y2="13"/></svg></span>
+    </div>
+
+    <header class="app-head">
+      <h1>Wednesday Walkers</h1>
+      <p>Walks around Exeter, every Wednesday</p>
+    </header>
+
+    <ol class="walks">
+      <li class="walk">
+        <p class="when">Wed 16 Dec, 10am</p>
+        <h2>Haldon Forest</h2>
+        <p class="where">Bullers Hill car park, 4½ miles</p>
+        <div class="going">
+          <span class="faces"><img src="images/face-6787568.jpg" alt=""><img src="images/face-36731544.jpg" alt=""><img src="images/face-8727416.jpg" alt=""><img src="images/face-7983622.jpg" alt=""></span>
+          <b>11 going</b>
+        </div>
+        <p class="you"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>You’re going</p>
+      </li>
+      <li class="walk">
+        <p class="when">Wed 23 Dec, 10am</p>
+        <h2>Topsham to Turf Locks</h2>
+        <p class="where">Topsham Quay, 5 miles, flat</p>
+        <div class="going">
+          <span class="faces"><img src="images/face-7983631.jpg" alt=""><img src="images/face-8727416.jpg" alt=""><img src="images/face-36731544.jpg" alt=""></span>
+          <b>7 going</b>
+        </div>
+        <button class="join" type="button">I’m going</button>
+      </li>
+      <li class="walk">
+        <p class="when">Wed 6 Jan, 10am</p>
+        <h2>Dawlish Warren</h2>
+        <p class="where">Warren car park, 3 miles</p>
+        <div class="going">
+          <span class="faces"><img src="images/face-7983622.jpg" alt=""><img src="images/face-6787568.jpg" alt=""></span>
+          <b>4 going</b>
+        </div>
+        <button class="join" type="button">I’m going</button>
+      </li>
+    </ol>
+    <p class="feedback">Something missing? <a href="#">Tell Maureen</a></p>
+  </div>
+</div>
+
+<script>
+// Maps the 390×844 screen onto the phone in the photo. The corners were
+// measured on the photo, as fractions of the 4:3 frame.
+(function () {
+  var corners = [[0.28364, 0.09533], [0.72893, 0.10190], [0.27136, 1.38857], [0.72393, 1.39524]];
+  var stage = document.querySelector(".stage"), screen = document.querySelector(".screen");
+  function adj(m) { return [m[4]*m[8]-m[5]*m[7], m[2]*m[7]-m[1]*m[8], m[1]*m[5]-m[2]*m[4], m[5]*m[6]-m[3]*m[8], m[0]*m[8]-m[2]*m[6], m[2]*m[3]-m[0]*m[5], m[3]*m[7]-m[4]*m[6], m[1]*m[6]-m[0]*m[7], m[0]*m[4]-m[1]*m[3]]; }
+  function mul(a, b) { var c = []; for (var i = 0; i < 3; i++) for (var j = 0; j < 3; j++) { var s = 0; for (var k = 0; k < 3; k++) s += a[3*i+k] * b[3*k+j]; c[3*i+j] = s; } return c; }
+  function mulv(m, v) { return [m[0]*v[0]+m[1]*v[1]+m[2]*v[2], m[3]*v[0]+m[4]*v[1]+m[5]*v[2], m[6]*v[0]+m[7]*v[1]+m[8]*v[2]]; }
+  function basis(p) { var m = [p[0][0], p[1][0], p[2][0], p[0][1], p[1][1], p[2][1], 1, 1, 1]; var v = mulv(adj(m), [p[3][0], p[3][1], 1]); return mul(m, [v[0], 0, 0, 0, v[1], 0, 0, 0, v[2]]); }
+  function place() {
+    if (getComputedStyle(screen).position !== "absolute") { screen.style.transform = ""; return; }
+    var w = stage.clientWidth, h = stage.clientHeight;
+    var src = [[0, 0], [390, 0], [0, 844], [390, 844]];
+    var dst = corners.map(function (c) { return [c[0] * w, c[1] * h]; });
+    var t = mul(basis(dst), adj(basis(src)));
+    t = t.map(function (x) { return x / t[8]; });
+    screen.style.transform = "matrix3d(" + [t[0], t[3], 0, t[6], t[1], t[4], 0, t[7], 0, 0, 1, 0, t[2], t[5], 0, t[8]].join(",") + ")";
+  }
+  place();
+  addEventListener("resize", place);
+})();
+</script>
+</body>
+</html>

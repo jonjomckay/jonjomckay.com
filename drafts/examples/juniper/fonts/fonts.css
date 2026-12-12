@@ -1,0 +1,8 @@
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 300 800;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  src: url(archivo-normal-300-800-w.woff2) format('woff2');
+  }

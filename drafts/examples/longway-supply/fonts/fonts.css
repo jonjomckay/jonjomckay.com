@@ -1,0 +1,35 @@
+@font-face {
+  font-family: 'Barlow';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(barlow-normal-400.woff2) format('woff2');
+  }
+@font-face {
+  font-family: 'Barlow';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(barlow-normal-500.woff2) format('woff2');
+  }
+@font-face {
+  font-family: 'Barlow';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(barlow-normal-600.woff2) format('woff2');
+  }
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(barlow-condensed-normal-600.woff2) format('woff2');
+  }
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(barlow-condensed-normal-800.woff2) format('woff2');
+  }

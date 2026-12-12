@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="shot-viewport" content="1280x800">
+<title>Q-2418 New oak staircase | Penrose Joinery</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root {
+  --ink:#1a1d21; --muted:#59606a; --line:#e1e4e8; --tint:#f4f5f6;
+  --yellow:#f5b800; --yellow-dark:#e0a800; --ok:#17733f; --ok-bg:#e8f4ec;
+}
+* { box-sizing:border-box; margin:0; }
+body { font:400 .875rem/1.5 "Schibsted Grotesk", Arial, sans-serif; color:var(--ink); background:#fff; }
+a { color:inherit; }
+img { display:block; max-width:100%; }
+button, input, select { font:inherit; color:inherit; }
+svg.i { width:1rem; height:1rem; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; flex:none; }
+
+.wrap { max-width:54rem; margin:0 auto; padding:0 1.5rem; }
+/* The area the service page shows: the accepted quote and the job panel. */
+.shot { position:absolute; top:0; left:calc(50% - 27rem); width:54rem; height:40.5rem; pointer-events:none; }
+
+.top { border-bottom:1px solid var(--line); }
+.top .wrap { height:3.5rem; display:flex; align-items:center; gap:2rem; }
+.logo { font-weight:700; font-size:1rem; text-decoration:none; }
+.top nav { display:flex; gap:1.5rem; height:100%; }
+.top nav a { display:flex; align-items:center; text-decoration:none; color:var(--muted); border-bottom:2px solid transparent; }
+.top nav a[aria-current] { color:var(--ink); font-weight:600; border-color:var(--yellow); }
+.me { margin-left:auto; color:var(--muted); }
+
+main.wrap { display:grid; grid-template-columns:minmax(0, 1fr) 18rem; gap:2.25rem; padding-top:1.75rem; align-items:start; }
+
+.crumb { display:flex; align-items:center; gap:.6rem; color:var(--muted); }
+.badge { display:inline-flex; align-items:center; gap:.3rem; padding:.1rem .5rem; border-radius:999px; background:var(--ok-bg); color:var(--ok); font-weight:600; font-size:.8125rem; }
+h1 { margin-top:.4rem; font-size:1.5rem; line-height:1.2; font-weight:700; letter-spacing:-.01em; }
+.who { margin-top:.2rem; color:var(--muted); }
+.who b { color:var(--ink); font-weight:600; }
+
+.survey { display:grid; grid-template-columns:12rem minmax(0, 1fr); gap:1.25rem; margin-top:1.5rem; }
+.survey img { width:12rem; height:9rem; object-fit:cover; border-radius:6px; }
+.survey h2, .lines-head { font-size:.8125rem; font-weight:600; color:var(--muted); }
+.survey p { margin-top:.3rem; }
+
+table { width:100%; border-collapse:collapse; margin-top:1.5rem; }
+th { text-align:left; font-size:.8125rem; font-weight:600; color:var(--muted); padding:0 0 .5rem; border-bottom:1px solid var(--line); }
+td { padding:.65rem 0; border-bottom:1px solid var(--line); }
+th:last-child, td:last-child { text-align:right; }
+tfoot td { border-bottom:0; font-weight:700; font-size:.9375rem; padding-top:.8rem; }
+tfoot tr + tr td { font-weight:400; font-size:.875rem; color:var(--muted); padding-top:0; }
+
+.panel { border:1px solid var(--line); border-radius:8px; padding:1.25rem; }
+.panel h2 { font-size:1rem; font-weight:700; }
+.panel > p { margin-top:.2rem; color:var(--muted); }
+.copied { list-style:none; padding:0; margin-top:.9rem; display:grid; gap:.35rem; }
+.copied li { display:flex; gap:.5rem; }
+.copied svg { color:var(--ok); margin-top:.15rem; }
+.field { margin-top:1rem; }
+.field label { display:block; font-weight:600; margin-bottom:.3rem; }
+.select { display:flex; align-items:center; justify-content:space-between; height:2.25rem; padding:0 .7rem; border:1px solid #c5cad1; border-radius:6px; background:#fff; }
+.select svg { color:var(--muted); }
+.panel .check { display:flex; gap:.5rem; margin-top:.9rem; color:var(--ink); }
+.check span { width:1rem; height:1rem; margin-top:.15rem; border-radius:4px; background:var(--ink); color:#fff; display:grid; place-items:center; flex:none; }
+.check svg { width:.75rem; height:.75rem; stroke-width:3; }
+.go { margin-top:1.25rem; width:100%; height:2.5rem; border:0; border-radius:6px; background:var(--yellow); font-weight:700; cursor:pointer; }
+.go:hover { background:var(--yellow-dark); }
+
+@media (max-width:52rem) {
+  .shot { display:none; }
+  .top nav { display:none; }
+  main.wrap { grid-template-columns:1fr; }
+  .survey { grid-template-columns:1fr; }
+}
+</style>
+</head>
+<body>
+<div class="shot" data-shot aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#">Penrose Joinery</a>
+    <nav aria-label="Sections">
+      <a href="#" aria-current="page">Quotes</a>
+      <a href="#">Jobs</a>
+      <a href="#">Workshop</a>
+      <a href="#">Invoices</a>
+    </nav>
+    <span class="me">Lucy Penrose</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <article>
+    <p class="crumb">Quote Q-2418 <span class="badge"><svg class="i"><use href="#i-check"/></svg>Accepted 11 December</span></p>
+    <h1>New oak staircase</h1>
+    <p class="who"><b>Rachel Widdicombe</b> · Ashburton</p>
+
+    <div class="survey">
+      <img src="images/stairs.jpg" alt="The existing painted staircase in the hall">
+      <div>
+        <h2>From the survey</h2>
+        <p>Straight flight, 13 risers. Replace the painted softwood stair with solid oak and square spindles. Keep the newel post at the bottom.</p>
+      </div>
+    </div>
+
+    <table>
+      <thead><tr><th>Item</th><th>Price</th></tr></thead>
+      <tbody>
+        <tr><td>Oak staircase, 13 risers</td><td>£8,340</td></tr>
+        <tr><td>Landing balustrade, 3.2 m</td><td>£1,704</td></tr>
+        <tr><td>Remove old stair and fit, 2 days</td><td>£2,052</td></tr>
+      </tbody>
+      <tfoot>
+        <tr><td>Total including VAT</td><td>£12,096</td></tr>
+        <tr><td>Deposit paid 12 December</td><td>£3,629</td></tr>
+      </tfoot>
+    </table>
+  </article>
+
+  <aside class="panel" aria-labelledby="make-job">
+    <h2 id="make-job">Turn into a job</h2>
+    <p>These come across from the quote:</p>
+    <ul class="copied">
+      <li><svg class="i"><use href="#i-check"/></svg>Customer and address</li>
+      <li><svg class="i"><use href="#i-check"/></svg>3 items and the price</li>
+      <li><svg class="i"><use href="#i-check"/></svg>Survey photos and notes</li>
+      <li><svg class="i"><use href="#i-check"/></svg>The deposit</li>
+    </ul>
+    <div class="field">
+      <label>Make in the workshop</label>
+      <div class="select">Week of 11 January <svg class="i"><use href="#i-down"/></svg></div>
+    </div>
+    <div class="field">
+      <label>Fit on site</label>
+      <div class="select">Mon 1 and Tue 2 February <svg class="i"><use href="#i-cal"/></svg></div>
+    </div>
+    <p class="check"><span><svg class="i"><use href="#i-check"/></svg></span>Email Rachel the fitting dates</p>
+    <button class="go" type="button">Create job J-1186</button>
+  </aside>
+</main>
+</body>
+</html>

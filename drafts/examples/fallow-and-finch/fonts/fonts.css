@@ -1,0 +1,14 @@
+@font-face {
+  font-family: 'Jost';
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(jost-italic-400-700.woff2) format('woff2');
+  }
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(jost-normal-400-700.woff2) format('woff2');
+  }

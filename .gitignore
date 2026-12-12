@@ -3,6 +3,8 @@
 # Installed skill and agent link; restore from skills-lock.json.
 /.agents/skills/impeccable/
 /.claude/skills/impeccable
+/.agents/skills/ui-taste/
+/.claude/skills/ui-taste
 /.claude/settings.local.json
 
 # Impeccable's per-user config and generated previews.
@@ -11,3 +13,9 @@
 /.impeccable/questions/
 /.impeccable/reference/
 /.impeccable/review/
+
+# npm dev tools for scripts/.
+/node_modules/
+
+# Temporary files, screenshots and logs.
+/.scratch/

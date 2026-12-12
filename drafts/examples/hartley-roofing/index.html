@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Get a quote | Hartley Roofing, Cullompton</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root { --slate:#1e2a32; --slate-2:#2c3a44; --ink:#1a2126; --grey:#5c6870; --line:#d6dcdf; --bg:#eef0f1; --amber:#f5a623; --amber-dark:#dd9112; }
+* { box-sizing:border-box; margin:0; }
+body { font:400 1rem/1.5 "Libre Franklin", "Helvetica Neue", Arial, sans-serif; font-variant-numeric:proportional-nums; color:var(--ink); background:var(--bg); }
+a { color:inherit; }
+img { display:block; max-width:100%; }
+button, input, textarea { font:inherit; color:inherit; }
+svg.i { width:1.15rem; height:1.15rem; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; flex:none; }
+.cond { font-family:"Saira Condensed", "Arial Narrow", sans-serif; }
+
+.site { background:var(--slate); color:#fff; }
+.site-in { max-width:70rem; margin:auto; padding:0 1.5rem; height:4.5rem; display:flex; align-items:center; gap:2.5rem; }
+.logo { font-family:"Saira Condensed", "Arial Narrow", sans-serif; font-weight:700; font-size:1.625rem; letter-spacing:.03em; text-transform:uppercase; text-decoration:none; }
+.logo span { font-weight:400; }
+.site nav { display:flex; gap:1.75rem; color:#c9d2d7; }
+.site nav a { text-decoration:none; }
+.phone { margin-left:auto; display:flex; align-items:center; gap:.5rem; color:var(--amber); font-weight:600; text-decoration:none; font-size:1.0625rem; }
+
+.page { max-width:70rem; margin:auto; padding:3rem 1.5rem 4rem; display:grid; grid-template-columns:minmax(0, 1fr) 39rem; gap:4rem; align-items:start; }
+.lead h1 { font-family:"Saira Condensed", "Arial Narrow", sans-serif; font-weight:700; font-size:3rem; line-height:1; text-transform:uppercase; color:var(--slate); }
+.lead p { margin-top:1rem; color:var(--grey); font-size:1.0625rem; }
+.lead ul { list-style:none; padding:0; margin-top:1.5rem; display:grid; gap:.6rem; }
+.lead li { display:flex; gap:.6rem; }
+.lead li svg { color:var(--slate); margin-top:.2rem; }
+
+.quote { position:relative; background:#fff; border:1px solid var(--line); border-radius:6px; }
+/* The area the service page shows: the quote form with a margin of page around it. */
+.shot { position:absolute; top:-2rem; left:-3.5rem; width:46rem; height:34.5rem; pointer-events:none; }
+.quote-head { background:var(--slate); color:#fff; padding:.9rem 1.75rem; border-radius:5px 5px 0 0; display:flex; align-items:baseline; justify-content:space-between; gap:1rem; }
+.quote-head h2 { font-family:"Saira Condensed", "Arial Narrow", sans-serif; font-weight:700; font-size:1.75rem; line-height:1.1; text-transform:uppercase; letter-spacing:.01em; }
+.quote-head p { color:#c9d2d7; font-size:.9375rem; }
+.quote-body { padding:1.4rem 1.75rem 1.6rem; }
+
+.field + .field { margin-top:1.15rem; }
+.label { display:block; font-weight:600; margin-bottom:.45rem; }
+.hint { font-weight:400; color:var(--grey); }
+.chips { display:flex; flex-wrap:wrap; gap:.5rem; }
+.chips label { padding:.4rem .8rem; font-size:.9375rem; border:1px solid var(--line); border-radius:4px; cursor:pointer; }
+.chips input { position:absolute; opacity:0; }
+.chips label:has(input:checked) { background:var(--slate); border-color:var(--slate); color:#fff; font-weight:500; }
+.row { display:grid; grid-template-columns:10rem minmax(0, 1fr); gap:1rem; }
+.input { word-spacing:.1em; width:100%; padding:.55rem .75rem; border:1px solid #b9c2c7; border-radius:4px; background:#fff; }
+
+.photos { display:flex; gap:.75rem; }
+.photo { position:relative; width:6.25rem; }
+.photo img { width:6.25rem; height:6.25rem; object-fit:cover; border-radius:4px; }
+.photo button { position:absolute; top:.3rem; right:.3rem; width:1.5rem; height:1.5rem; border-radius:50%; border:0; background:rgb(20 28 33 / .75); color:#fff; display:grid; place-items:center; padding:0; }
+.photo button svg { width:.85rem; height:.85rem; }
+.add { width:6.25rem; height:6.25rem; border:1.5px dashed #a9b3b9; border-radius:4px; background:#f6f7f8; display:grid; place-content:center; justify-items:center; gap:.25rem; color:var(--grey); font-size:.875rem; }
+
+.send { display:flex; align-items:center; gap:1rem; margin-top:1.5rem; }
+.send button { background:var(--amber); border:0; border-radius:4px; padding:.75rem 1.4rem; font-weight:600; color:var(--slate); cursor:pointer; }
+.send button:hover { background:var(--amber-dark); }
+.send p { color:var(--grey); font-size:.9375rem; }
+
+footer { background:var(--slate); color:#c9d2d7; font-size:.9375rem; }
+footer div { max-width:70rem; margin:auto; padding:1.5rem; display:flex; gap:2rem; flex-wrap:wrap; }
+
+@media (max-width:60rem) {
+  .shot { display:none; }
+  .site nav { display:none; }
+  .page { grid-template-columns:1fr; gap:2rem; padding-top:2rem; }
+  .lead h1 { font-size:2.25rem; }
+  .quote-head { flex-direction:column; gap:.2rem; }
+  .row { grid-template-columns:1fr; }
+  .photos { flex-wrap:wrap; }
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-image-plus" viewBox="0 0 24 24"><path d="M16 5h6"/><path d="M19 2v6"/><path d="M21 11.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7.5"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/><circle cx="9" cy="9" r="2"/></symbol>
+</svg>
+
+<header class="site">
+  <div class="site-in">
+    <a class="logo" href="#">Hartley <span>Roofing</span></a>
+    <nav aria-label="Main">
+      <a href="#">Repairs</a>
+      <a href="#">New roofs</a>
+      <a href="#">Flat roofs</a>
+      <a href="#">Our work</a>
+    </nav>
+    <a class="phone" href="#"><svg class="i"><use href="#i-phone"/></svg>01632 960 274</a>
+  </div>
+</header>
+
+<main class="page">
+  <div class="lead">
+    <h1>Get a roofing quote</h1>
+    <p>Most repairs we can price from your photos, so you don’t have to wait in for a visit.</p>
+    <ul>
+      <li><svg class="i"><use href="#i-check"/></svg>Free, with no obligation</li>
+      <li><svg class="i"><use href="#i-check"/></svg>A reply within one working day</li>
+      <li><svg class="i"><use href="#i-check"/></svg>Insurance work welcome</li>
+    </ul>
+  </div>
+
+  <form class="quote" action="#">
+    <div class="shot" data-shot></div>
+    <div class="quote-head">
+      <h2>Tell us about the job</h2>
+      <p>Takes about 2 minutes</p>
+    </div>
+    <div class="quote-body">
+      <div class="field">
+        <span class="label">What needs doing?</span>
+        <div class="chips">
+          <label><input type="radio" name="job" checked>Leak or damage</label>
+          <label><input type="radio" name="job">Slipped slates</label>
+          <label><input type="radio" name="job">Gutters</label>
+          <label><input type="radio" name="job">Chimney</label>
+        </div>
+      </div>
+
+      <div class="field row">
+        <label><span class="label">Postcode</span><input class="input" value="EX15 2JN"></label>
+        <label><span class="label">What’s happening?</span><input class="input" value="Leaking into the back bedroom"></label>
+      </div>
+
+      <div class="field">
+        <span class="label">Photos <span class="hint">· close-ups, and one of the whole roof</span></span>
+        <div class="photos">
+          <div class="photo"><img src="images/slates.jpg" alt="Mossy slates, some slipped"><button type="button" aria-label="Remove"><svg class="i"><use href="#i-x"/></svg></button></div>
+          <div class="photo"><img src="images/gutter.jpg" alt="A blocked gutter with plants growing in it"><button type="button" aria-label="Remove"><svg class="i"><use href="#i-x"/></svg></button></div>
+          <div class="photo"><img src="images/ceiling.jpg" alt="A damp, flaking bedroom ceiling"><button type="button" aria-label="Remove"><svg class="i"><use href="#i-x"/></svg></button></div>
+          <button class="add" type="button"><svg class="i"><use href="#i-image-plus"/></svg>Add photos</button>
+        </div>
+      </div>
+
+      <div class="send">
+        <button type="submit">Send for a quote</button>
+        <p>Next, your name and number.</p>
+      </div>
+    </div>
+  </form>
+</main>
+
+<footer><div><span>Hartley Roofing, Exeter Hill, Cullompton</span><a href="#">01632 960 274</a><span>Mon to Fri, 8am to 5pm</span></div></footer>
+</body>
+</html>

@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Job book · Ellery Property Services</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root { --side:#1f2a2e; --bg:#f2f4f3; --ink:#1b2326; --mute:#5f6c72; --line:#dde3e2; --teal:#0f7c6c; --teal-bg:#e9f4f1; --amber:#c98a12; --amber-ink:#875a05; --amber-bg:#fdf4e1; --red:#c2412d; --red-ink:#a3321f; --blue:#2f63b5; }
+* { box-sizing:border-box; margin:0; }
+body { background:var(--bg); color:var(--ink); font:400 .9375rem/1.45 "IBM Plex Sans", sans-serif; }
+img { display:block; max-width:100%; }
+button { font:inherit; cursor:pointer; }
+.ico { width:1.15rem; height:1.15rem; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; flex:none; }
+.av { width:1.9rem; height:1.9rem; border-radius:50%; display:inline-grid; place-items:center; font-size:.75rem; font-weight:600; color:#fff; flex:none; }
+
+.app { display:grid; grid-template-columns:14rem minmax(0,1fr) 23rem; min-height:100vh; }
+
+.side { background:var(--side); color:#c9d4d2; padding:1.25rem 1rem; display:flex; flex-direction:column; gap:.2rem; }
+.brand { color:#fff; font-weight:600; font-size:1rem; line-height:1.25; display:flex; gap:.6rem; align-items:center; padding:0 .5rem 1.1rem; }
+.brand svg { width:1.75rem; height:1.75rem; }
+.search { display:flex; align-items:center; gap:.5rem; background:#2a373c; border-radius:.4rem; padding:.5rem .65rem; color:#93a3a6; margin-bottom:.9rem; }
+.search input { background:none; border:0; color:#fff; font:inherit; outline:0; min-width:0; flex:1; }
+.search input::placeholder { color:#93a3a6; }
+.side a { display:flex; gap:.7rem; align-items:center; color:inherit; text-decoration:none; padding:.55rem .65rem; border-radius:.4rem; }
+.side a.on { background:#33444a; color:#fff; }
+.side a span { margin-left:auto; font-size:.8125rem; opacity:.75; }
+.who { margin-top:auto; border-top:1px solid #33444a; padding:1rem .5rem 0; font-size:.875rem; }
+.who small { display:block; font-size:inherit; opacity:.65; }
+
+.main { padding:1.5rem 1.75rem 2rem; min-width:0; }
+.top { display:flex; align-items:center; gap:.6rem; }
+h1 { font-size:1.5rem; font-weight:600; margin-right:auto; }
+.btn { border:1px solid var(--line); background:#fff; color:var(--ink); border-radius:.4rem; padding:.45rem .85rem; }
+.btn.pri { background:var(--teal); border-color:var(--teal); color:#fff; font-weight:500; }
+.tabs { display:flex; gap:1.75rem; border-bottom:1px solid var(--line); margin:1rem 0 1.25rem; }
+.tabs a { color:var(--mute); text-decoration:none; font-weight:500; padding:.6rem 0; margin-bottom:-1px; border-bottom:2px solid transparent; }
+.tabs a.on { color:var(--ink); border-color:var(--teal); }
+.tabs a span { margin-left:.35rem; background:var(--amber-bg); color:var(--amber-ink); font-size:.75rem; font-weight:600; padding:.1rem .45rem; border-radius:99px; }
+
+.board { background:#fff; border:1px solid var(--line); border-radius:.5rem; overflow:hidden; }
+.days, .cells { display:grid; grid-template-columns:repeat(5, minmax(0,1fr)); }
+.days span { padding:.7rem .75rem; font-weight:600; border-bottom:1px solid var(--line); }
+.days b { font-weight:400; color:var(--mute); margin-left:.2rem; }
+.days .today, .days .today b { color:var(--teal); background:var(--teal-bg); }
+.lane + .lane { border-top:1px solid var(--line); }
+.lane h2 { display:flex; align-items:center; gap:.6rem; font-size:.9375rem; font-weight:600; padding:.85rem .75rem .35rem; background:linear-gradient(90deg, transparent 80%, var(--teal-bg) 0); }
+.lane h2 small { font-size:inherit; font-weight:400; color:var(--mute); }
+.cells > div { padding:.4rem .75rem 1rem; display:flex; flex-direction:column; gap:.5rem; min-height:5.5rem; }
+.cells .span2 { grid-column:span 2; }
+.cells .today { background:var(--teal-bg); }
+
+.job { display:block; text-decoration:none; color:var(--ink); background:#fff; border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:.35rem; padding:.55rem .65rem; }
+.job b { display:block; font-weight:600; line-height:1.3; }
+.job span { display:block; font-size:.8125rem; color:var(--mute); margin-top:.15rem; }
+.job em { display:block; font-style:normal; font-size:.8125rem; font-weight:600; margin-top:.35rem; }
+.job.wait { border-left-color:var(--amber); }
+.job.wait em { color:var(--amber-ink); }
+.job.urgent { border-left-color:var(--red); }
+.job.urgent em { color:var(--red-ink); }
+.job.done { background:#f6f8f7; border-left-color:#b9c3c1; color:var(--mute); }
+.job.done b { font-weight:500; }
+.job.done em { font-weight:400; }
+.job.sel { box-shadow:0 0 0 2px var(--ink); }
+
+.detail { background:#fff; border-left:1px solid var(--line); display:flex; flex-direction:column; }
+.detail figure { position:relative; }
+.detail img { width:100%; aspect-ratio:3/2; object-fit:cover; }
+figcaption { position:absolute; left:.75rem; bottom:.75rem; background:rgba(15,20,22,.72); color:#fff; font-size:.8125rem; padding:.2rem .5rem; border-radius:.3rem; }
+.detail .in { padding:1.25rem 1.5rem 1.5rem; display:flex; flex-direction:column; gap:1.2rem; flex:1; }
+.ref { font-family:"IBM Plex Mono", monospace; font-size:.8125rem; color:var(--mute); }
+.detail h2 { font-size:1.375rem; font-weight:600; line-height:1.25; margin:.1rem 0 .55rem; }
+.pill { display:inline-block; font-size:.8125rem; font-weight:600; padding:.15rem .6rem; border-radius:99px; background:var(--amber-bg); color:var(--amber-ink); }
+dl { display:grid; grid-template-columns:5.25rem 1fr; gap:.45rem .75rem; }
+dt { color:var(--mute); }
+dd { margin:0; }
+.detail h3 { font-size:.9375rem; font-weight:600; margin-bottom:.3rem; }
+.mat p { display:flex; justify-content:space-between; gap:1rem; padding:.4rem 0; border-bottom:1px solid var(--line); }
+.mat .ok { color:var(--teal); }
+.mat .due { color:var(--amber-ink); font-weight:500; }
+.notes p { padding:.3rem 0; }
+.notes time { font-family:"IBM Plex Mono", monospace; font-size:.8125rem; color:var(--mute); margin-right:.5rem; }
+.files p { display:flex; gap:.55rem; align-items:center; padding:.3rem 0; }
+.files small { margin-left:auto; font-size:.8125rem; color:var(--mute); }
+.detail .in > .btn { padding:.7rem; }
+
+.mtop, .mobile, .tabbar { display:none; }
+@media (max-width: 900px) {
+  body { display:flex; flex-direction:column; min-height:100vh; }
+  .app { display:block; flex:1; min-height:0; }
+  .side, .detail, .top, .tabs, .board { display:none; }
+  .mtop { display:flex; justify-content:space-between; align-items:center; background:var(--side); color:#fff; padding:.85rem 1rem; font-weight:600; }
+  .mtop .brand { padding:0; font-size:1.0625rem; }
+  .mtop .brand svg { width:1.5rem; height:1.5rem; }
+  .mtop time { font-weight:400; color:#c9d4d2; }
+  .main { padding:1.25rem 1rem 1.5rem; }
+  .mobile { display:flex; flex-direction:column; gap:.75rem; }
+  .mobile h1 { font-size:1.375rem; }
+  .mobile .sub { color:var(--mute); margin-top:-.6rem; }
+  .mobile h2 { font-size:1.0625rem; margin-top:.75rem; }
+  .mobile .job { padding:.85rem 1rem; }
+  .mobile .job b { font-size:1.0625rem; }
+  .mobile .job span, .mobile .job em { font-size:.875rem; }
+  .mobile .job img { aspect-ratio:2/1; object-fit:cover; border-radius:.25rem; margin-bottom:.75rem; }
+  .tabbar { display:flex; position:sticky; bottom:0; background:#fff; border-top:1px solid var(--line); justify-content:space-around; padding:.7rem 0; font-weight:500; color:var(--mute); }
+  .tabbar .on { color:var(--teal); }
+}
+</style>
+</head>
+<body>
+<div class="mtop"><span class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z" fill="#7fd1c0"/></svg>Ellery Property Services</span><time>Fri 11 Dec</time></div>
+<div class="app">
+  <nav class="side" aria-label="Main">
+    <div class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z" fill="#7fd1c0"/></svg>Ellery Property Services</div>
+    <label class="search"><svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input placeholder="Search" aria-label="Search jobs, customers and postcodes"></label>
+    <a class="on" href="#"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>Job book <span>23</span></a>
+    <a href="#"><svg class="ico" viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg>Enquiries <span>4</span></a>
+    <a href="#"><svg class="ico" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/></svg>Quotes <span>7</span></a>
+    <a href="#"><svg class="ico" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18 14.8c2 .7 3.2 2.5 3.6 5.2"/></svg>Customers</a>
+    <a href="#"><svg class="ico" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg>Invoices <span>2</span></a>
+    <a href="#"><svg class="ico" viewBox="0 0 24 24"><path d="M2 7h12v9H2zM14 10h4l3 3v3h-7"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>Van stock</a>
+    <a href="#"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg>Team</a>
+    <div class="who">Sian Ellery<small>Office · Crediton</small></div>
+  </nav>
+
+  <main class="main">
+    <div class="top">
+      <h1>Week of 7 December</h1>
+      <button class="btn" aria-label="Previous week">‹</button><button class="btn">Today</button><button class="btn" aria-label="Next week">›</button>
+      <button class="btn pri">+ New job</button>
+    </div>
+    <nav class="tabs" aria-label="Views"><a class="on" href="#">Board</a><a href="#">To be scheduled<span>5</span></a><a href="#">Map</a></nav>
+
+    <div class="board">
+      <div class="days"><span>Mon <b>7</b></span><span>Tue <b>8</b></span><span>Wed <b>9</b></span><span>Thu <b>10</b></span><span class="today">Fri <b>11</b></span></div>
+      <section class="lane" aria-label="Dan Pearce">
+        <h2><span class="av" style="background:#2f63b5">DP</span>Dan Pearce <small>Plumbing · Van 1</small></h2>
+        <div class="cells">
+          <div><a class="job done" href="#"><b>Boiler service</b><span>Exwick</span><em>Done</em></a></div>
+          <div class="span2"><a class="job done" href="#"><b>Bathroom refit, days 3–4</b><span>Pinhoe</span><em>Done</em></a></div>
+          <div><a class="job wait" href="#"><b>Leaking valve</b><span>Alphington</span><em>Parts due Mon</em></a></div>
+          <div class="today"><a class="job urgent" href="#"><b>No hot water</b><span>8:00 · Crediton</span><em>Urgent</em></a><a class="job" href="#"><b>Quote visit</b><span>14:00 · Upton Pyne</span></a></div>
+        </div>
+      </section>
+      <section class="lane" aria-label="Ellie Rowe">
+        <h2><span class="av" style="background:#7a4bb5">ER</span>Ellie Rowe <small>Electrics · Van 2</small></h2>
+        <div class="cells">
+          <div><a class="job done" href="#"><b>EICR, rental flat</b><span>St Thomas</span><em>Done</em></a></div>
+          <div></div>
+          <div><a class="job done" href="#"><b>Consumer unit swap</b><span>Topsham</span><em>Done</em></a></div>
+          <div><a class="job done" href="#"><b>Outdoor sockets</b><span>Alphington</span><em>Done</em></a></div>
+          <div class="today"><a class="job wait sel" href="#" aria-current="true"><b>Kitchen rewire, first fix</b><span>9:00 · Newton St Cyres</span><em>Waiting on parts</em></a></div>
+        </div>
+      </section>
+      <section class="lane" aria-label="Kofi Mensah">
+        <h2><span class="av" style="background:#0f7c6c">KM</span>Kofi Mensah <small>General · Van 3</small></h2>
+        <div class="cells">
+          <div><a class="job done" href="#"><b>Gutter clear</b><span>Heavitree</span><em>Done</em></a></div>
+          <div><a class="job done" href="#"><b>Fence panels</b><span>Pennsylvania</span><em>Done</em></a></div>
+          <div><a class="job wait" href="#"><b>Loft hatch</b><span>Pinhoe</span><em>Timber on order</em></a></div>
+          <div></div>
+          <div class="today"><a class="job" href="#"><b>Door rehang ×3</b><span>10:30 · Exeter</span></a></div>
+        </div>
+      </section>
+    </div>
+
+    <section class="mobile" aria-label="Today">
+      <h1>Today, 3 jobs</h1>
+      <p class="sub">Ellie Rowe · Van 2</p>
+      <a class="job wait" href="#"><img src="images/kitchen.jpg" alt="The customer’s kitchen before the rewire"><b>Kitchen rewire, first fix</b><span>9:00 · Old Mill Cottage, Newton St Cyres</span><em>Waiting on parts: RCBOs due Monday</em></a>
+      <a class="job" href="#"><b>Smoke alarm swap</b><span>13:30 · Crediton</span></a>
+      <a class="job" href="#"><b>Quote visit: garage sub-board</b><span>16:00 · Shobrooke</span></a>
+      <h2>Monday</h2>
+      <a class="job" href="#"><b>Kitchen rewire, second fix</b><span>8:30 · Newton St Cyres</span></a>
+    </section>
+  </main>
+
+  <aside class="detail" aria-label="Job details">
+    <figure><img src="images/kitchen.jpg" alt="The customer’s kitchen before the rewire, with units under dust sheets"><figcaption>Kitchen before · 1 of 3</figcaption></figure>
+    <div class="in">
+      <div>
+        <p class="ref">J-2301</p>
+        <h2>Kitchen rewire, first fix</h2>
+        <span class="pill">Waiting on parts</span>
+      </div>
+      <dl>
+        <dt>Customer</dt><dd>Hannah Pike</dd>
+        <dt>Address</dt><dd>Old Mill Cottage, Newton St Cyres EX5 5BT</dd>
+        <dt>Phone</dt><dd>07700 900418</dd>
+        <dt>Assigned</dt><dd>Ellie Rowe</dd>
+        <dt>Quote</dt><dd>Q-104 · £2,460 accepted</dd>
+      </dl>
+      <div class="mat">
+        <h3>Materials</h3>
+        <p><span>2.5mm T&amp;E, 100m</span><span class="ok">On van</span></p>
+        <p><span>Back boxes ×14</span><span class="ok">On van</span></p>
+        <p><span>RCBO 32A ×2</span><span class="due">Due Monday</span></p>
+      </div>
+      <div class="notes">
+        <h3>Notes</h3>
+        <p><time>08:52</time>Ellie: on site, key under the slate</p>
+        <p><time>Thu</time>Sian: customer away until 3pm, dog in utility</p>
+      </div>
+      <div class="files">
+        <h3>Files</h3>
+        <p><svg class="ico" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/></svg>Q-104 quote.pdf<small>84 KB</small></p>
+        <p><svg class="ico" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/></svg>Circuit plan, rev 2.pdf<small>212 KB</small></p>
+      </div>
+      <button class="btn pri">Mark first fix done</button>
+    </div>
+  </aside>
+</div>
+<nav class="tabbar" aria-label="Sections"><span class="on">Today</span><span>Jobs</span><span>Notes</span><span>More</span></nav>
+</body>
+</html>

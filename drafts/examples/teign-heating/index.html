@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="shot-viewport" content="1280x800">
+<title>Your properties | Teign Heating</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root {
+  --teal:#0b5563; --teal-dark:#083f4a;
+  --ink:#172126; --muted:#56646b; --line:#e0e6e9;
+  --ok:#1a6e3f; --due:#9a4a00; --due-bg:#fff5e8;
+}
+* { box-sizing:border-box; margin:0; }
+body { font:400 .875rem/1.5 "Red Hat Text", Arial, sans-serif; color:var(--ink); background:#fff; }
+a { color:var(--teal); }
+img { display:block; }
+button { font:inherit; cursor:pointer; }
+svg.i { width:1rem; height:1rem; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; flex:none; }
+
+.wrap { max-width:54rem; margin:0 auto; padding:0 1.5rem; }
+/* The area the service page shows: the signed-in bar and the landlord's properties. */
+.shot { position:absolute; top:0; left:calc(50% - 27rem); width:54rem; height:40.5rem; pointer-events:none; }
+
+.bar { background:var(--teal); color:#fff; }
+.bar .wrap { height:3.5rem; display:flex; align-items:center; gap:2rem; }
+.logo { font-family:"Red Hat Display", Arial, sans-serif; font-weight:700; font-size:1.0625rem; color:#fff; text-decoration:none; }
+.bar nav { display:flex; gap:1.5rem; height:100%; }
+.bar nav a { display:flex; align-items:center; color:#cfe3e7; text-decoration:none; border-bottom:2px solid transparent; }
+.bar nav a[aria-current] { color:#fff; font-weight:600; border-color:#fff; }
+.account { margin-left:auto; display:flex; align-items:center; gap:.6rem; }
+.av { width:1.75rem; height:1.75rem; border-radius:50%; background:#fff; color:var(--teal); display:grid; place-items:center; font-weight:700; font-size:.75rem; }
+.account a { color:#cfe3e7; margin-left:.4rem; }
+
+.head { display:flex; align-items:flex-end; gap:1rem; padding:1.75rem 0 1.25rem; }
+h1 { font-family:"Red Hat Display", Arial, sans-serif; font-size:1.5rem; line-height:1.2; font-weight:700; }
+.head p { color:var(--muted); margin-top:.15rem; }
+.actions { margin-left:auto; display:flex; gap:.5rem; }
+.btn { display:flex; align-items:center; gap:.4rem; height:2.25rem; padding:0 .9rem; border-radius:6px; font-weight:600; }
+.btn.primary { background:var(--teal); color:#fff; border:0; }
+.btn.primary:hover { background:var(--teal-dark); }
+.btn.plain { background:#fff; color:var(--ink); border:1px solid #c6d0d4; }
+
+.props { list-style:none; padding:0; border-top:1px solid var(--line); }
+.prop { display:grid; grid-template-columns:5rem minmax(0, 1fr) auto; gap:1rem; align-items:center; padding:.9rem 0; border-bottom:1px solid var(--line); }
+.prop img { width:5rem; height:3.75rem; object-fit:cover; border-radius:4px; }
+.addr { font-weight:600; font-size:.9375rem; }
+.addr span { font-weight:400; color:var(--muted); }
+.cert { display:flex; align-items:center; gap:.35rem; margin-top:.15rem; color:var(--ok); }
+.cert.due { color:var(--due); font-weight:600; }
+.booked { color:var(--muted); margin-top:.1rem; padding-left:1.35rem; }
+.docs { display:flex; gap:1rem; }
+.docs a { display:flex; align-items:center; gap:.3rem; font-weight:500; text-decoration:none; }
+.docs a:hover { text-decoration:underline; }
+
+h2 { font-family:"Red Hat Display", Arial, sans-serif; font-size:1rem; font-weight:700; margin:1.75rem 0 .5rem; }
+.sent { list-style:none; padding:0; border-top:1px solid var(--line); }
+.sent li { display:flex; align-items:center; gap:.6rem; padding:.65rem 0; border-bottom:1px solid var(--line); }
+.sent svg { color:var(--muted); }
+.sent a { font-weight:500; }
+.sent span { margin-left:auto; color:var(--muted); }
+
+@media (max-width:50rem) {
+  .shot { display:none; }
+  .bar nav, .account a { display:none; }
+  .head { flex-direction:column; align-items:flex-start; }
+  .actions { margin-left:0; }
+  .prop { grid-template-columns:4rem minmax(0, 1fr); }
+  .prop img { width:4rem; height:3rem; }
+  .docs { grid-column:2; }
+  .sent li { flex-wrap:wrap; }
+  .sent span { margin-left:1.6rem; width:100%; }
+}
+</style>
+</head>
+<body>
+<div class="shot" data-shot aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m17 8-5-5-5 5"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/></symbol>
+</svg>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="#">Teign Heating</a>
+    <nav aria-label="Sections">
+      <a href="#" aria-current="page">Properties</a>
+      <a href="#">Documents</a>
+      <a href="#">Invoices</a>
+    </nav>
+    <div class="account"><span class="av" aria-hidden="true">PN</span>Priya Natt <a href="#">Sign out</a></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="head">
+    <div>
+      <h1>Your properties</h1>
+      <p>3 properties · 1 gas safety check due soon</p>
+    </div>
+    <div class="actions">
+      <button class="btn plain" type="button">Book a visit</button>
+      <button class="btn primary" type="button"><svg class="i"><use href="#i-up"/></svg>Send us documents</button>
+    </div>
+  </div>
+
+  <ul class="props">
+    <li class="prop">
+      <img src="images/queen-street.jpg" alt="">
+      <div>
+        <p class="addr">22 Queen Street <span>Newton Abbot</span></p>
+        <p class="cert due"><svg class="i"><use href="#i-alert"/></svg>Gas safety check due 4 January</p>
+        <p class="booked">Engineer booked for Tuesday 29 December, 9 to 11am</p>
+      </div>
+      <div class="docs"><a href="#"><svg class="i"><use href="#i-down"/></svg>Certificate</a><a href="#"><svg class="i"><use href="#i-down"/></svg>Service report</a></div>
+    </li>
+    <li class="prop">
+      <img src="images/den-crescent.jpg" alt="">
+      <div>
+        <p class="addr">4 Den Crescent <span>Teignmouth</span></p>
+        <p class="cert"><svg class="i"><use href="#i-check"/></svg>Gas safety valid to 21 August 2027</p>
+      </div>
+      <div class="docs"><a href="#"><svg class="i"><use href="#i-down"/></svg>Certificate</a><a href="#"><svg class="i"><use href="#i-down"/></svg>Service report</a></div>
+    </li>
+    <li class="prop">
+      <img src="images/brunswick-place.jpg" alt="">
+      <div>
+        <p class="addr">Flat 1, 6 Brunswick Place <span>Dawlish</span></p>
+        <p class="cert"><svg class="i"><use href="#i-check"/></svg>Gas safety valid to 9 October 2027</p>
+      </div>
+      <div class="docs"><a href="#"><svg class="i"><use href="#i-down"/></svg>Certificate</a><a href="#"><svg class="i"><use href="#i-down"/></svg>Service report</a></div>
+    </li>
+  </ul>
+
+  <h2>Documents you’ve sent us</h2>
+  <ul class="sent">
+    <li><svg class="i"><use href="#i-file"/></svg><a href="#">New tenant’s contact details</a><span>4 Den Crescent · 8 December</span></li>
+    <li><svg class="i"><use href="#i-file"/></svg><a href="#">Boiler warranty</a><span>22 Queen Street · 2 December</span></li>
+  </ul>
+</main>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Fallow &amp; Finch | Café and bakery in Topsham</title>
+<meta name="description" content="Café and bakery on Fore Street, Topsham. Breakfast, lunch, coffee and bread baked every morning.">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root { --black:#171717; --grey:#5c5c5c; --rule:#e2e2e2; --yolk:#f7c531; }
+* { box-sizing:border-box; margin:0; }
+body { font:400 1.0625rem/1.6 Jost, "Futura", sans-serif; color:var(--black); background:#fff; }
+a { color:inherit; }
+img { display:block; max-width:100%; }
+.notice { background:var(--yolk); text-align:center; font-size:.9375rem; padding:.55rem 1rem; }
+.notice a { font-weight:500; }
+.site-header { display:flex; align-items:center; justify-content:space-between; padding:1.1rem clamp(1rem,4vw,3rem); }
+.logo { text-decoration:none; line-height:1; }
+.logo b { display:block; font-weight:600; font-size:1.375rem; letter-spacing:.14em; }
+.logo span { font-size:.75rem; letter-spacing:.3em; text-transform:uppercase; color:var(--grey); }
+.site-header nav { display:flex; gap:2rem; align-items:center; font-size:1rem; }
+.site-header nav a { text-decoration:none; }
+.site-header nav a:hover { text-decoration:underline; text-underline-offset:.3em; }
+.icon { width:1.25rem; height:1.25rem; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; vertical-align:-.2em; }
+.menu-btn { display:none; background:none; border:0; font:inherit; gap:.4rem; align-items:center; }
+.hero { position:relative; height:min(78vh, 46rem); min-height:26rem; color:#fff; }
+.hero img { width:100%; height:100%; object-fit:cover; object-position:50% 40%; }
+.hero::after { content:""; position:absolute; inset:0; background:linear-gradient(to top, rgb(0 0 0 / .62), rgb(0 0 0 / 0) 55%); }
+.hero-text { position:absolute; z-index:1; left:clamp(1rem,4vw,3rem); right:1rem; bottom:clamp(1.5rem,5vw,3.5rem); max-width:40rem; }
+h1 { font-weight:500; font-size:clamp(2.2rem,4.6vw,3.6rem); line-height:1.05; letter-spacing:-.01em; }
+.hero p { font-size:1.2rem; margin-top:.6rem; }
+.buttons { display:flex; flex-wrap:wrap; gap:.75rem; margin-top:1.4rem; }
+.btn { display:inline-block; padding:.75rem 1.4rem; font-weight:500; text-decoration:none; border:2px solid currentColor; }
+.btn.solid { background:#fff; color:var(--black); border-color:#fff; }
+.btn.dark { background:var(--yolk); color:var(--black); border-color:var(--yolk); }
+.facts { display:grid; grid-template-columns:repeat(3,1fr); border-bottom:1px solid var(--rule); }
+.facts > div { padding:1.6rem clamp(1rem,4vw,3rem); }
+.facts > div + div { border-left:1px solid var(--rule); }
+.facts h2, .label { font-size:.8125rem; font-weight:600; letter-spacing:.14em; text-transform:uppercase; margin-bottom:.4rem; }
+.facts p { color:var(--grey); }
+.facts strong { color:var(--black); font-weight:500; }
+.wrap { max-width:76rem; margin:auto; padding:0 clamp(1rem,4vw,3rem); }
+.christmas { border-bottom:1px solid var(--rule); }
+.christmas .wrap { display:grid; grid-template-columns:1fr 1fr; gap:clamp(2rem,5vw,4.5rem); align-items:center; padding-block:clamp(2.5rem,6vw,4.5rem); }
+.christmas img { width:100%; aspect-ratio:4/5; object-fit:cover; }
+h2.big { font-weight:500; font-size:clamp(1.9rem,3.4vw,2.6rem); line-height:1.1; margin-bottom:.9rem; }
+.price-list { list-style:none; padding:0; margin:1.3rem 0 1.5rem; border-top:1px solid var(--rule); }
+.price-list li { display:flex; justify-content:space-between; gap:1rem; padding:.6rem 0; border-bottom:1px solid var(--rule); }
+.small { font-size:.9375rem; color:var(--grey); }
+.christmas .small { margin-top:.9rem; }
+.menu { padding-block:clamp(3rem,7vw,5rem); }
+.menu-top { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:end; gap:1rem; margin-bottom:1.6rem; }
+.tabs { display:flex; border-bottom:1px solid var(--rule); margin-bottom:1.5rem; gap:1.8rem; }
+.tabs button { background:none; border:0; font:inherit; padding:.5rem 0; color:var(--grey); cursor:pointer; border-bottom:2px solid transparent; margin-bottom:-1px; }
+.tabs [aria-selected=true] { color:var(--black); border-color:var(--black); font-weight:500; }
+.dishes { display:grid; grid-template-columns:1fr 1fr; gap:0 4rem; }
+.dish { display:grid; grid-template-columns:1fr auto; gap:.1rem 1rem; padding:.9rem 0; border-bottom:1px solid var(--rule); }
+.dish h3 { font-weight:500; font-size:1.0625rem; }
+.dish p { grid-column:1; color:var(--grey); font-size:.9375rem; }
+.diet { font-size:.75rem; font-weight:600; color:var(--grey); margin-left:.3rem; }
+.photos { display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:.5rem; }
+.photos img { width:100%; height:22rem; object-fit:cover; }
+.insta { display:flex; justify-content:space-between; align-items:baseline; padding:1rem 0 4rem; }
+footer { background:var(--black); color:#d9d9d9; padding-block:3rem 2rem; }
+footer .wrap { display:grid; grid-template-columns:1fr 1fr 1.3fr; gap:2.5rem; }
+footer .label { color:#fff; }
+footer form { display:flex; margin-top:.6rem; }
+footer input { flex:1; min-width:0; font:inherit; padding:.65rem .8rem; border:1px solid #555; background:#222; color:#fff; }
+footer button { font:inherit; font-weight:500; background:var(--yolk); border:0; padding:0 1.1rem; cursor:pointer; }
+.legal { grid-column:1/-1; border-top:1px solid #333; padding-top:1.2rem; font-size:.875rem; color:#999; display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; }
+@media (max-width: 800px) {
+  .site-header nav { display:none; }
+  .menu-btn { display:inline-flex; }
+  .hero { height:70vh; min-height:30rem; }
+  .facts, .christmas .wrap, .dishes, footer .wrap { grid-template-columns:1fr; }
+  .facts > div + div { border-left:0; border-top:1px solid var(--rule); }
+  .facts > div { padding-block:1.1rem; }
+  .christmas img { aspect-ratio:3/2; }
+  .photos { grid-template-columns:1fr 1fr; }
+  .photos img { height:11rem; }
+  .photos img:first-child { grid-column:1/-1; height:14rem; }
+  .tabs { overflow-x:auto; }
+}
+</style>
+</head>
+<body>
+<p class="notice">Christmas: we’re closed 24–27 December. <a href="#christmas">Order bread and mince pies</a> by Sunday 20th.</p>
+<header class="site-header">
+  <a class="logo" href="#"><b>FALLOW &amp; FINCH</b><span>Café · Bakery</span></a>
+  <nav aria-label="Main">
+    <a href="#menu">Menu</a>
+    <a href="#christmas">Christmas orders</a>
+    <a href="#visit">Find us</a>
+    <a href="#">Work with us</a>
+    <a href="#" aria-label="Instagram"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a>
+  </nav>
+  <button class="menu-btn" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+</header>
+<main>
+  <section class="hero">
+    <img src="images/counter.jpg" alt="Customers queueing at the counter, with bread and cakes in front of the till">
+    <div class="hero-text">
+      <h1>Café and bakery on Fore Street, Topsham</h1>
+      <p>Breakfast, lunch and coffee, with bread and pastries baked here every morning.</p>
+      <div class="buttons"><a class="btn solid" href="#menu">See the menu</a><a class="btn" href="#visit">Opening hours</a></div>
+    </div>
+  </section>
+
+  <section class="facts" id="visit" aria-label="Visiting">
+    <div><h2>Today</h2><p><strong>Open 8am–4pm.</strong> Kitchen until 2:30pm. Bread usually sells out by 1pm on Saturdays.</p></div>
+    <div><h2>Where</h2><p><strong>14 Fore Street, Topsham EX3 0HF.</strong> Five minutes’ walk from the station. Dogs welcome.</p></div>
+    <div><h2>Tables</h2><p>Most tables are kept for walk-ins. For 6 or more, call <strong>01632 960 214</strong>.</p></div>
+  </section>
+
+  <section class="christmas" id="christmas">
+    <div class="wrap">
+      <img src="images/croissants.jpg" alt="Croissants and pastries on the counter under glass domes" loading="lazy">
+      <div>
+        <h2 class="big">Christmas orders</h2>
+        <p>Order online and collect from the café on 22 or 23 December. Pay when you collect.</p>
+        <ul class="price-list">
+          <li><span>Stollen, whole</span><span>£16.00</span></li>
+          <li><span>Mince pies, box of 6</span><span>£12.00</span></li>
+          <li><span>Large sourdough</span><span>£5.80</span></li>
+          <li><span>Seeded rye</span><span>£6.20</span></li>
+        </ul>
+        <a class="btn dark" href="#">Place an order</a>
+        <p class="small">Orders close Sunday 20 December at 4pm.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu wrap" id="menu">
+    <div class="menu-top">
+      <h2 class="big" style="margin:0">Menu</h2>
+      <a href="#">Download menu with allergens (PDF, 140 KB)</a>
+    </div>
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true">Breakfast</button>
+      <button role="tab" aria-selected="false">Lunch</button>
+      <button role="tab" aria-selected="false">Bakery</button>
+      <button role="tab" aria-selected="false">Drinks</button>
+    </div>
+    <div class="dishes">
+      <div class="dish"><h3>Sourdough toast, butter and jam <span class="diet">V</span></h3><span>£5.50</span></div>
+      <div class="dish"><h3>Eggs on toast <span class="diet">V</span></h3><span>£9.00</span><p>Fried, poached or scrambled. Add bacon £3.</p></div>
+      <div class="dish"><h3>Bacon roll</h3><span>£7.50</span><p>Dry-cured bacon from a farm near Crediton</p></div>
+      <div class="dish"><h3>Smoked haddock rarebit</h3><span>£13.50</span><p>On toasted sourdough with a poached egg</p></div>
+      <div class="dish"><h3>Granola, yoghurt and poached fruit <span class="diet">V</span></h3><span>£7.00</span></div>
+      <div class="dish"><h3>Mushrooms on toast <span class="diet">VG</span></h3><span>£10.00</span><p>Garlic, thyme and lemon</p></div>
+    </div>
+    <p class="small" style="margin-top:1rem">Breakfast is served until 11:30am. Gluten-free bread available. Please tell us about any allergies when you order.</p>
+  </section>
+
+  <section class="wrap" aria-label="Photos">
+    <div class="photos">
+      <img src="images/interior.jpg" alt="The café counter and seating" loading="lazy">
+      <img src="images/pastries.jpg" alt="Brownies and pastries on the counter" loading="lazy">
+      <img src="images/counter.jpg" alt="Staff behind the coffee machine" style="object-position:85% 50%" loading="lazy">
+    </div>
+    <p class="insta"><span class="small">Today’s bakes go up on Instagram at 8am.</span><a href="#">@fallowandfinch</a></p>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div><p class="label">Opening hours</p><p>Wed–Fri 8am–4pm<br>Saturday 8am–5pm<br>Sunday 9am–3pm<br>Closed Monday and Tuesday</p></div>
+    <div><p class="label">Contact</p><p>14 Fore Street<br>Topsham, Exeter EX3 0HF<br>01632 960 214<br>hello@fallowandfinch.co.uk</p></div>
+    <div><p class="label">Newsletter</p><p>New bakes and seasonal menus, about once a month.</p><form onsubmit="return false"><input type="email" placeholder="Email address" aria-label="Email address"><button>Sign up</button></form></div>
+    <div class="legal"><span>© 2026 Fallow &amp; Finch Ltd</span><span><a href="#">Allergens</a> · <a href="#">Privacy</a></span></div>
+  </div>
+</footer>
+</body>
+</html>

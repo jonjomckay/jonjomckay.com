@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Coldharbour Lido | Outdoor swimming in Bovey Tracey</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root { --navy:#0c2a4a; --ink:#13202d; --grey:#5b6673; --line:#dde3e8; --red:#d8432b; --red-dark:#b93520; --aqua:#e8f4f7; }
+* { box-sizing:border-box; margin:0; }
+body { font:400 1.0625rem/1.5 "Rethink Sans", "Helvetica Neue", Arial, sans-serif; color:var(--ink); background:#fff; }
+a { color:inherit; }
+img { display:block; max-width:100%; }
+.display { font-family:"Big Shoulders Display", Impact, sans-serif; }
+
+/* The area the service page shows: the first view of the homepage. */
+.shot { position:absolute; top:0; left:0; width:80rem; height:60rem; pointer-events:none; }
+
+.notice { background:var(--navy); color:#fff; text-align:center; font-size:.875rem; padding:.6rem 1rem; }
+.notice b { font-weight:600; }
+
+.site-in { max-width:75rem; margin:auto; padding:0 1.5rem; height:4.75rem; display:flex; align-items:center; gap:3rem; }
+.logo { font-family:"Big Shoulders Display", Impact, sans-serif; font-weight:800; font-size:1.875rem; letter-spacing:.02em; text-transform:uppercase; color:var(--navy); text-decoration:none; line-height:1; }
+.site nav { display:flex; gap:2rem; font-size:1rem; }
+.site nav a { text-decoration:none; }
+.site nav a:hover { text-decoration:underline; }
+.book { margin-left:auto; background:var(--red); color:#fff; text-decoration:none; font-weight:600; padding:.7rem 1.2rem; border-radius:4px; }
+.book:hover { background:var(--red-dark); }
+
+.hero img { width:100%; height:32.5rem; object-fit:cover; object-position:50% 58%; }
+
+.intro { max-width:75rem; margin:auto; padding:2.5rem 1.5rem 0; display:grid; grid-template-columns:minmax(0, 1fr) 33rem; gap:4rem; }
+h1 { font-family:"Big Shoulders Display", Impact, sans-serif; font-weight:800; font-size:3.5rem; line-height:1; color:var(--navy); }
+.intro p { margin-top:1rem; color:var(--grey); max-width:32rem; }
+
+.today-head { display:flex; align-items:baseline; justify-content:space-between; gap:1rem; padding-bottom:.6rem; border-bottom:2px solid var(--navy); }
+.today-head h2 { font-family:"Big Shoulders Display", Impact, sans-serif; font-weight:800; font-size:1.75rem; line-height:1; color:var(--navy); }
+.today-head span { color:var(--grey); font-size:.9375rem; }
+.times { list-style:none; padding:0; }
+.times li { display:grid; grid-template-columns:7.5rem minmax(0, 1fr) auto; align-items:center; gap:1rem; padding:.7rem 0; border-bottom:1px solid var(--line); }
+.times .t { font-weight:600; font-variant-numeric:tabular-nums; }
+.times .s { color:var(--grey); font-size:.9375rem; }
+.times a { font-weight:600; color:var(--red); }
+.times .full { color:var(--grey); }
+.week-link { display:inline-block; margin-top:.75rem; font-weight:600; }
+
+.week { max-width:75rem; margin:4.5rem auto 0; padding:0 1.5rem; }
+.week h2, .visit h2 { font-family:"Big Shoulders Display", Impact, sans-serif; font-weight:800; font-size:2.25rem; color:var(--navy); margin-bottom:1rem; }
+table { width:100%; border-collapse:collapse; }
+th, td { text-align:left; padding:.75rem .75rem .75rem 0; border-bottom:1px solid var(--line); vertical-align:top; }
+thead th { font-size:.875rem; color:var(--grey); font-weight:500; }
+tbody th { font-weight:600; white-space:nowrap; }
+td span { display:block; color:var(--grey); font-size:.9375rem; }
+
+.visit { max-width:75rem; margin:4.5rem auto 0; padding:2.5rem 1.5rem; background:var(--aqua); display:grid; grid-template-columns:repeat(3, 1fr); gap:2rem; }
+.visit h2 { grid-column:1 / -1; margin:0; }
+.visit h3 { font-size:1.0625rem; margin-bottom:.4rem; }
+.visit p { color:var(--grey); }
+
+footer { max-width:75rem; margin:3rem auto 0; padding:1.5rem 1.5rem 3rem; color:var(--grey); font-size:.9375rem; display:flex; gap:2rem; flex-wrap:wrap; border-top:1px solid var(--line); }
+
+@media (max-width:60rem) {
+  .shot { display:none; }
+  .site-in { gap:1rem; height:4rem; }
+  .site nav { display:none; }
+  .logo { font-size:1.5rem; }
+  .hero img { height:15rem; }
+  .intro { grid-template-columns:1fr; gap:2rem; padding-top:1.75rem; }
+  h1 { font-size:2.5rem; }
+  .times li { grid-template-columns:6.5rem minmax(0, 1fr) auto; }
+  .week table { font-size:.9375rem; }
+  .week thead { display:none; }
+  .week tr { display:grid; grid-template-columns:1fr 1fr; padding:.5rem 0; border-bottom:1px solid var(--line); }
+  .week th, .week td { border:0; padding:.2rem 0; }
+  .week tbody th { grid-column:1 / -1; }
+  .visit { grid-template-columns:1fr; }
+}
+</style>
+</head>
+<body>
+<div class="shot" data-shot></div>
+
+<p class="notice">Open every day except Mondays through the winter. <b>The water was 8.1°C at 7am.</b></p>
+
+<header class="site">
+  <div class="site-in">
+    <a class="logo" href="#">Coldharbour Lido</a>
+    <nav aria-label="Main">
+      <a href="#">Swim times</a>
+      <a href="#">Prices</a>
+      <a href="#">Sauna</a>
+      <a href="#">Lessons</a>
+      <a href="#">Visit</a>
+    </nav>
+    <a class="book" href="#">Book a swim</a>
+  </div>
+</header>
+
+<main>
+  <figure class="hero">
+    <img src="images/swimmer.jpg" alt="A swimmer doing front crawl between the lane ropes" width="2000" height="1362">
+  </figure>
+
+  <section class="intro">
+    <div>
+      <h1>Bovey Tracey’s outdoor pool, open all year</h1>
+      <p>A 33 metre unheated pool on the edge of Dartmoor, with a wood-fired sauna on the poolside. Run by a community trust since 2015.</p>
+    </div>
+
+    <div class="today">
+      <div class="today-head">
+        <h2>Swim times today</h2>
+        <span>Saturday 12 December</span>
+      </div>
+      <ol class="times">
+        <li><span class="t">7:00 to 8:30</span><span>Early lane swim</span><span class="full">Full</span></li>
+        <li><span class="t">10:00 to 11:30</span><span>Public swim <span class="s">· 22 spaces</span></span><a href="#">Book</a></li>
+        <li><span class="t">14:00 to 15:00</span><span>Swim and sauna <span class="s">· 2 spaces</span></span><a href="#">Book</a></li>
+      </ol>
+      <a class="week-link" href="#">This week’s swim times</a>
+    </div>
+  </section>
+
+  <section class="week">
+    <h2>This week</h2>
+    <table>
+      <thead><tr><th>Day</th><th>Early</th><th>Morning</th><th>Afternoon</th></tr></thead>
+      <tbody>
+        <tr><th>Saturday 12</th><td>7:00 lane swim<span>Full</span></td><td>10:00 public swim</td><td>14:00 swim and sauna</td></tr>
+        <tr><th>Sunday 13</th><td>7:00 lane swim</td><td>10:00 public swim</td><td>14:00 swim and sauna</td></tr>
+        <tr><th>Monday 14</th><td colspan="3">Closed</td></tr>
+        <tr><th>Tuesday 15</th><td>7:00 lane swim</td><td>11:30 junior club<span>Members only</span></td><td>15:00 lane swim</td></tr>
+        <tr><th>Wednesday 16</th><td>7:00 lane swim</td><td>10:00 public swim</td><td>14:00 swim and sauna</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="visit">
+    <h2>Visiting</h2>
+    <div><h3>Prices</h3><p>Adults £6.20, children £3.10, swim and sauna £9.50. Book up to 7 days ahead, or pay at the kiosk if there’s space.</p></div>
+    <div><h3>Getting here</h3><p>Station Road, Bovey Tracey. Free parking at Mill Marsh, 3 minutes’ walk.</p></div>
+    <div><h3>Cold water</h3><p>The pool isn’t heated. Under 8s must be in the water with an adult.</p></div>
+  </section>
+</main>
+
+<footer>
+  <span>Coldharbour Lido, Station Road, Bovey Tracey</span>
+  <a href="#">01632 960 412</a>
+  <a href="#">hello@coldharbourlido.org.uk</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="shot-viewport" content="1280x800">
+<title>Sign in | Harland &amp; Vosper client portal</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root { --green:#1f5641; --green-dark:#163f30; --ink:#1b2420; --grey:#5b6661; --line:#d3dbd7; --paper:#fbfaf7; }
+* { box-sizing:border-box; margin:0; }
+body { font:400 1rem/1.5 "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif; color:var(--ink); background:var(--paper); }
+a { color:var(--green); }
+img { display:block; max-width:100%; }
+input, button { font:inherit; color:inherit; }
+
+.page { position:relative; min-height:100vh; display:grid; grid-template-columns:1fr 1fr; }
+/* The area the service page shows: the sign-in form and the edge of the photo. */
+.shot { position:absolute; top:3.75rem; left:5rem; width:56rem; height:42rem; pointer-events:none; }
+
+.side { display:flex; flex-direction:column; justify-content:center; padding:3rem 2rem; }
+.panel { width:100%; max-width:24rem; margin:0 auto; }
+
+.logo { display:flex; align-items:baseline; gap:.6rem; text-decoration:none; color:var(--ink); }
+.logo b { font-family:"Spectral", Georgia, serif; font-weight:600; font-size:1.5rem; letter-spacing:-.01em; }
+.logo span { color:var(--grey); font-size:.9375rem; }
+
+h1 { margin-top:2.75rem; font-family:"Spectral", Georgia, serif; font-weight:600; font-size:2.25rem; line-height:1.1; letter-spacing:-.015em; text-wrap:balance; }
+.lede { margin-top:.75rem; color:var(--grey); }
+
+form { margin-top:2rem; }
+.field + .field { margin-top:1.1rem; }
+.field-head { display:flex; justify-content:space-between; align-items:baseline; margin-bottom:.4rem; }
+label { font-weight:600; }
+.field-head a { font-size:.9375rem; }
+input { width:100%; height:3rem; padding:0 .9rem; border:1px solid #b9c4bf; border-radius:6px; background:#fff; }
+input[type="password"] { letter-spacing:.15em; }
+.sign-in { margin-top:1.5rem; width:100%; height:3rem; border:0; border-radius:6px; background:var(--green); color:#fff; font-weight:600; cursor:pointer; }
+.sign-in:hover { background:var(--green-dark); }
+
+.new { margin-top:1.75rem; padding-top:1.25rem; border-top:1px solid var(--line); color:var(--grey); font-size:.9375rem; }
+
+.photo { position:relative; }
+.photo img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:18% 50%; }
+
+@media (max-width:52rem) {
+  .shot { display:none; }
+  .page { grid-template-columns:1fr; }
+  .photo { order:-1; height:12rem; }
+  .side { padding:2rem 1.25rem 3rem; }
+  h1 { margin-top:2rem; font-size:1.875rem; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="shot" data-shot></div>
+
+  <main class="side">
+    <div class="panel">
+      <a class="logo" href="#"><b>Harland &amp; Vosper</b><span>Solicitors</span></a>
+
+      <h1>Sign in to follow your move</h1>
+      <p class="lede">See where your sale or purchase is up to, send us documents and message your solicitor.</p>
+
+      <form action="#">
+        <div class="field">
+          <div class="field-head"><label for="email">Email address</label></div>
+          <input id="email" type="email" autocomplete="email" value="megan.trelawny@gmail.com">
+        </div>
+        <div class="field">
+          <div class="field-head"><label for="password">Password</label><a href="#">Forgotten your password?</a></div>
+          <input id="password" type="password" autocomplete="current-password" value="cornishpasty">
+        </div>
+        <button class="sign-in" type="submit">Sign in</button>
+      </form>
+
+      <p class="new">New client? We’ll email you a link to set up your account when we open your file.</p>
+    </div>
+  </main>
+
+  <div class="photo">
+    <img src="images/house.jpg" alt="A row of cream-painted Victorian terraced houses with bay windows" width="1600" height="1067">
+  </div>
+</div>
+</body>
+</html>

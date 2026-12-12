@@ -6,6 +6,13 @@
       "skillPath": ".agents/skills/impeccable/SKILL.md",
       "source": "pbakaus/impeccable",
       "sourceType": "github"
+    },
+    "ui-taste": {
+      "commit": "7a87e2d5fb2549304dc3f08138c5fad289b9e469",
+      "computedHash": "a4c48295837a94a23b97fa8c3b9f6b2258e2342fb387578ff9ba37b713a61545",
+      "skillPath": "skills/ui-taste/SKILL.md",
+      "source": "rob1-alt/ui-taste",
+      "sourceType": "github"
     }
   },
   "version": 2
